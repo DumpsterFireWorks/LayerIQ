@@ -29,6 +29,26 @@ Start with read-only monitoring and a clearly labeled connection state. Remote a
 
 Platform expansion is sequential: complete macOS, then qualify Windows, then develop the mobile companion. These are roadmap commitments and exploration targets, not shipped capabilities or release dates.
 
+## Multi-provider AI and community printer support
+
+These are approved roadmap directions for later milestones, not claims of shipped functionality. Preserve the current macOS qualification sequence and the existing Windows and mobile companion roadmap.
+
+### AI provider choice in Studio and Slicer
+
+- Both desktop workspaces should support a shared, interchangeable provider interface with OpenAI and Anthropic API access using each user's own API key.
+- Offer Sign in with ChatGPT and Sign in with Claude in both workspaces only where the respective provider officially supports and permits that authentication method and open-source distribution. No assumption that a consumer subscription grants third-party application access, and no reuse of CLI tokens or developer credentials.
+- Local-model providers remain a future option. Keep the provider boundary separate from CAD generation, profile validation, slicing, and hardware control.
+- Users supply their own accounts or API credentials, held in platform-appropriate secure storage. Show provider identity, actual capability, cost/usage where available, and clear mock/offline/error states. Preserve manual review and explicit approval for CAD and profile changes.
+- LayerIQ is intended as free, open-source software; third-party model access may require the user's separate subscription or API charges. Review the licensing, authentication, redistribution, privacy, and eligibility requirements of each integration before public release. An unsupported sign-in option remains unavailable, not emulated.
+
+### Printer profiles and community contributions
+
+- Qualify AnkerMake M5 first. After the initial macOS workflow, prioritize evaluating Bambu Lab, Prusa, and Creality/Klipper-compatible machines. These are candidate families, not confirmed hardware compatibility.
+- Reuse existing OrcaSlicer profile definitions and inheritance where licensing and compatibility allow; avoid duplicating the slicing engine. Separate slicing/profile compatibility from real printer connectivity, camera support, and machine-control qualification.
+- Develop a GitHub-based, community-maintained profile library for printer models, nozzle variants, filaments, and process settings. Document upstream origin, license, compatible firmware/nozzle/material, version history, and reproducible print-quality and timing evidence.
+- Define contributor documentation and a review/test workflow for submitted profiles. Validate schema, machine limits, inheritance and representative slicing, track provenance, and distinguish experimental community submissions from qualified profiles. Never silently replace a user's working settings.
+- Keep connectivity adapters modular so new printer families can be added without rewriting the Studio, Slicer or companion UI. Each adapter's actual supported capabilities and safety restrictions are individually qualified.
+
 See the [December 27 validation record](VALIDATION.md) for the demonstrated workflow and remaining limitations.
 
 ## Release criteria
