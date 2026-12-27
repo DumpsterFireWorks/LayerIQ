@@ -37,6 +37,12 @@ An owner-approved, bounded search through the native Studio interface returned o
 
 An isolated, synthetic qualification demonstrated the native printer status workspace, explicit connection lifecycle, conservative identity and freshness checks, bounded failure handling, and validation of synthetic camera frames. A separate reviewer verified 17/17 focused regression cases on the corrected candidate, with signed build and recoverable baseline checks. Development reports recorded 211 passing backend tests and 62 passing Swift tests. The test did not establish real hardware connectivity or camera access. Configured connection authentication, actual device identity, source measurement freshness, and live camera access remain separate qualification milestones.
 
+## Owner reference baseline and preparation
+
+The original, successful reference print was produced using the existing vendor slicer. Its original geometry and complete stored slicer project, including object-level settings overrides, have been captured and verified byte-identical across the owner’s development computers. The reference is preserved unchanged; any future optimization uses a separate working copy. Slicer time and material estimates do not establish actual elapsed time or real material consumption. No quantitative improvement has yet been measured and LayerIQ did not produce the original physical print.
+
+A source-level connection-preparation review is complete. It identified remaining qualification requirements for configured bridge startup, authenticated read-only communications, device identity and reliable measurement freshness. The next work is restricted to an isolated synthetic bridge verification; no real account, printer, camera, or machine-control operation is part of this phase.
+
 ## Scope and limitations
 
 - This is one synthetic calibration part, not a benchmark of arbitrary CAD generation.
