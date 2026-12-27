@@ -50,13 +50,29 @@ LayerIQ is in private, personal-use prototype development. This public repositor
 
 | Capability | Status |
 | --- | --- |
-| Native macOS interface and shared project workflow | Prototype demonstrated |
+| Native macOS interface, interactive mesh viewport and shared project revisions | Prototype demonstrated |
 | Local OrcaSlicer execution | Demonstrated with synthetic parts |
-| AI-assisted profile review, apply and rollback | Prototype demonstrated |
-| Local parametric CAD | Engine qualified; end-to-end generation undergoing qualification |
-| Model discovery and adaptation | Planned |
+| AI-assisted profile review, apply and rollback | Prototype demonstrated with live AI and actual slicing |
+| Local parametric CAD | Live conversational design → validated geometry → approved revision → actual slice demonstrated |
+| Model discovery and adaptation | Next approved milestone; live discovery not yet qualified |
 | Printer telemetry and camera | Read-only integration under qualification |
 | Physical print acceptance and adaptive calibration | Not yet publicly qualified |
+
+### First live design-to-slice milestone · December 27, 2026
+
+A natural-language request produced a real **30 × 20 × 8 mm calibration block with a 6 mm through-hole** through the live AI provider and local CadQuery engine. The native application presented the pending design, accepted explicit human approval, handed the geometry to Slicer, and generated actual OrcaSlicer toolpaths.
+
+| Result | Recorded value |
+| --- | ---: |
+| Closed mesh | 1,024 triangles |
+| Detected mesh topology defects | 0 |
+| Slice layers | 67 |
+| Estimated print time | 19m 37s |
+| Estimated filament | 3.45 g |
+| Reported backend regression tests | 85/85 |
+| Reported Swift regression tests | 25/25 |
+
+Read the [validation record](docs/VALIDATION.md) for scope, limitations and acceptance details. This synthetic test did not contact a printer or produce a physical part.
 
 These are development milestones, not production certifications. No public binary, installer, build instructions or compatibility guarantees are available at this stage.
 
