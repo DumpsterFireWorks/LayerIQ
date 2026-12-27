@@ -41,7 +41,9 @@ An isolated, synthetic qualification demonstrated the native printer status work
 
 The original, successful reference print was produced using the existing vendor slicer. Its original geometry and complete stored slicer project, including object-level settings overrides, have been captured and verified byte-identical across the owner’s development computers. The reference is preserved unchanged; any future optimization uses a separate working copy. Slicer time and material estimates do not establish actual elapsed time or real material consumption. No quantitative improvement has yet been measured and LayerIQ did not produce the original physical print.
 
-A source-level connection-preparation review is complete. It identified remaining qualification requirements for configured bridge startup, authenticated read-only communications, device identity and reliable measurement freshness. The next work is restricted to an isolated synthetic bridge verification; no real account, printer, camera, or machine-control operation is part of this phase.
+## Offline bridge evidence qualification
+
+A subsequent isolated bridge-evidence candidate independently passed 20/20 focused synthetic regression tests, including conservative measurement freshness and independent nozzle/bed handling. Signed application pairing and a recoverable baseline were verified. The development reports recorded 238 passing Node.js tests and 62 passing Swift tests; the full suites were not independently repeated in this closure. The next milestone is native session integration. No live account, printer, camera or machine-control operation was part of this phase; real device authentication, identity, measurement timestamps and camera behavior remain unqualified.
 
 ## Scope and limitations
 
