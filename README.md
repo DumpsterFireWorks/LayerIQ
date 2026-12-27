@@ -86,6 +86,10 @@ The native printer workspace and read-only adapter completed isolated, synthetic
 
 Read the [validation record](docs/VALIDATION.md) for scope, limitations and acceptance details. This synthetic test did not contact a printer or produce a physical part.
 
+### Manufacturing reference and next qualification · December 27, 2026
+
+A previously successful owner-printed reference part and its exact slicer project have been preserved for later comparison. The current engineering work is offline printer-connection preparation and synthetic verification, before any authenticated hardware test. The optimization goal is a **25–35% reduction in measured print cycle time without noticeable quality loss**; this is a target, not an achieved result. The original part was printed with the existing vendor slicer, not LayerIQ.
+
 These are development milestones, not production certifications. No public binary, installer, build instructions or compatibility guarantees are available at this stage.
 
 ## Technology
