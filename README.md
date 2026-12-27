@@ -1,7 +1,9 @@
 # LayerIQ
 
 **Intelligent additive manufacturing.**  
-Powered by **Applied Intelligence**.
+Powered by **[Applied Intelligence](https://appliedintelco.com/)**.
+
+[Official website](https://appliedintelco.com/) · [Research and development](https://appliedintelco.com/research)
 
 [![License: Apache 2.0](https://img.shields.io/badge/public%20materials-Apache%202.0-B5D3E2.svg)](LICENSE)
 [![Status: Research prototype](https://img.shields.io/badge/status-research%20prototype-596779.svg)](docs/ROADMAP.md)
@@ -47,6 +49,8 @@ See [Architecture](docs/ARCHITECTURE.md) for component responsibilities and inte
 ## Development status
 
 LayerIQ is in private, personal-use prototype development. This public repository currently contains project documentation and governance materials, **not a downloadable application or the complete application source**.
+
+The intended public offering is a **free, open-source manufacturing application**, subject to completion, security review and third-party licensing clearance. The application itself is intended to be free; optional external AI services may require a user-provided account or API credits. Public documentation is available now, while application source and installers are not yet released.
 
 | Capability | Status |
 | --- | --- |
