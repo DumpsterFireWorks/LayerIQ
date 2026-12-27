@@ -20,7 +20,7 @@ Instead of starting with a file and hundreds of machine settings, start with wha
 | Studio | Slicer |
 | --- | --- |
 | Describe a manufacturing problem | Select machine, material and process profiles |
-| Discover existing printable designs (planned) | Review and approve AI-assisted setting changes |
+| Discover existing printable designs with source and license information | Review and approve AI-assisted setting changes |
 | Create and revise parametric geometry | Generate actual toolpaths with OrcaSlicer |
 | Inspect a 3D model and design requirements | Review print estimates, warnings and results |
 | Evaluate manufacturing feasibility | Prepare for supervised printer integration |
@@ -58,7 +58,7 @@ The intended public offering is a **free, open-source manufacturing application*
 | Local OrcaSlicer execution | Demonstrated with synthetic parts |
 | AI-assisted profile review, apply and rollback | Prototype demonstrated with live AI and actual slicing |
 | Local parametric CAD | Live conversational design → validated geometry → approved revision → actual slice demonstrated |
-| Model discovery and adaptation | Next approved milestone; live discovery not yet qualified |
+| Model discovery and adaptation | Live model discovery demonstrated; external import remains to qualify |
 | Printer telemetry and camera | Read-only integration under qualification |
 | Physical print acceptance and adaptive calibration | Not yet publicly qualified |
 
@@ -75,6 +75,10 @@ A natural-language request produced a real **30 × 20 × 8 mm calibration block 
 | Estimated filament | 3.45 g |
 | Reported backend regression tests | 85/85 |
 | Reported Swift regression tests | 25/25 |
+
+### Live model discovery milestone · December 27, 2026
+
+The native Studio workspace completed an actual, explicitly enabled web search for a printable calibration cube. It displayed a sourced STL listing with creator, stated license and a manual import option. No model was downloaded or imported. The signed candidate recorded 101 passing backend tests and 31 passing Swift tests, including synthetic discovery, provenance, import and slicing checks. External model import and search-cost optimization remain to be qualified.
 
 Read the [validation record](docs/VALIDATION.md) for scope, limitations and acceptance details. This synthetic test did not contact a printer or produce a physical part.
 

@@ -29,11 +29,15 @@ The CAD integration uses a finite, validated parametric specification rather tha
 
 The corrected Gate D build recorded 85 passing Node.js tests and 25 passing Swift tests in its development reports. The live workflow was subsequently exercised by a separate acceptance agent through the native interface. A real integration defect involving stale tool instructions was identified and corrected before live acceptance.
 
+## Live sourced model discovery
+
+An owner-approved, bounded search through the native Studio interface returned one public printable STL listing after two hosted web searches. The application displayed the creator, original source page, stated license, supporting text and uncertainty, with explicit browser-open and import controls. The listing was not independently evaluated for physical suitability or licensing; no file was downloaded, no design was applied and no printer was contacted. The signed discovery candidate recorded 101 passing Node.js tests and 31 passing Swift tests, including mocked search and synthetic import/provenance checks. A real external-file import is still pending. The observed search usage also motivates a separate cost/efficiency review before routine use.
+
 ## Scope and limitations
 
 - This is one synthetic calibration part, not a benchmark of arbitrary CAD generation.
 - Geometry and slice estimates do not establish physical strength, fit, print quality or material consumption.
 - No printer was contacted and no physical part was printed in this acceptance test.
-- Model discovery is the next approved development milestone; live search and import are not yet accepted.
+- Live model discovery is demonstrated; actual external model import, licensing review and physical suitability remain unqualified.
 - Printer connectivity, camera monitoring and calibration feedback require separate qualification.
 - Public source and binary distribution remain subject to dependency licensing, security and release review.
