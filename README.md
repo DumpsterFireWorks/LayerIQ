@@ -95,6 +95,18 @@ These are development milestones, not production certifications. No public binar
 
 See [Third-party technology and licensing](docs/THIRD_PARTY.md). LayerIQ is independently developed and is not endorsed by the referenced upstream projects or manufacturers.
 
+## Platform roadmap
+
+One product, one shared engineering core, multiple native interfaces.
+
+| Platform | Direction |
+| --- | --- |
+| macOS | Complete and qualify the native Studio and Slicer application first |
+| Windows | Native desktop variant with shared project format, engineering services and validated feature parity |
+| iPhone / iPad | Exploratory printer companion for secure status, camera, progress, notifications, and qualified controls |
+
+Platform expansion follows macOS acceptance and printer qualification. Windows and mobile are roadmap items, not released applications. Future manufacturing feedback will compare known-good quality baselines with actual print cycle time and measured results, without treating slicer estimates as physical validation.
+
 ## Roadmap and participation
 
 Read the [roadmap](docs/ROADMAP.md), [contribution guidelines](CONTRIBUTING.md) and [security policy](SECURITY.md). Public issue reports and design feedback are welcome; please do not attach secrets, private printer credentials, personal photos or unlicensed model files.
