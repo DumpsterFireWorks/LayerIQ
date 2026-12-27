@@ -33,6 +33,10 @@ The corrected Gate D build recorded 85 passing Node.js tests and 25 passing Swif
 
 An owner-approved, bounded search through the native Studio interface returned one public printable STL listing after two hosted web searches. The application displayed the creator, original source page, stated license, supporting text and uncertainty, with explicit browser-open and import controls. The listing was not independently evaluated for physical suitability or licensing; no file was downloaded, no design was applied and no printer was contacted. The signed discovery candidate recorded 101 passing Node.js tests and 31 passing Swift tests, including mocked search and synthetic import/provenance checks. A real external-file import is still pending. The observed search usage also motivates a separate cost/efficiency review before routine use.
 
+## Offline read-only printer integration
+
+An isolated, synthetic qualification demonstrated the native printer status workspace, explicit connection lifecycle, conservative identity and freshness checks, bounded failure handling, and validation of synthetic camera frames. A separate reviewer verified 17/17 focused regression cases on the corrected candidate, with signed build and recoverable baseline checks. Development reports recorded 211 passing backend tests and 62 passing Swift tests. The test did not establish real hardware connectivity or camera access. Configured connection authentication, actual device identity, source measurement freshness, and live camera access remain separate qualification milestones.
+
 ## Scope and limitations
 
 - This is one synthetic calibration part, not a benchmark of arbitrary CAD generation.
