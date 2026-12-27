@@ -1,0 +1,26 @@
+# Local and generated artifacts
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.p8
+*.mobileprovision
+node_modules/
+.build/
+DerivedData/
+build/
+dist/
+*.app
+*.dmg
+*.gcode
+*.log
+# Private operational data
+credentials/
+secrets/
+private/
+local-data/
+upstream/
+
