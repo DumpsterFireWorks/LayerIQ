@@ -59,7 +59,7 @@ The intended public offering is a **free, open-source manufacturing application*
 | AI-assisted profile review, apply and rollback | Prototype demonstrated with live AI and actual slicing |
 | Local parametric CAD | Live conversational design → validated geometry → approved revision → actual slice demonstrated |
 | Model discovery and adaptation | Live model discovery demonstrated; external import remains to qualify |
-| Printer telemetry and camera | Offline read-only adapter and separate bridge evidence independently accepted on synthetic fixtures; native integration, live connection and camera pending |
+| Printer telemetry and camera | Offline read-only adapter, bridge evidence and native status integration independently accepted on synthetic fixtures; live connection and camera pending |
 | Physical print acceptance and adaptive calibration | Not yet publicly qualified |
 
 ### First live design-to-slice milestone · December 27, 2026
@@ -84,13 +84,13 @@ The native Studio workspace completed an actual, explicitly enabled web search f
 
 The native printer workspace and read-only adapter completed isolated, synthetic qualification for device identity, measurement freshness, connection lifecycle, failure handling, and synthetic camera frames. A separate reviewer passed all 17 focused regression cases on the corrected candidate. Development reports recorded 211 passing backend tests and 62 passing Swift tests. No real printer or camera was contacted; configured connection and hardware verification are next.
 
-A subsequent offline bridge-evidence milestone independently passed 20/20 focused regression tests, including measurement freshness, with signed artifact and rollback checks. Development reports recorded 238 passing backend tests and 62 passing Swift tests. Native session integration is next; actual device authorization, telemetry and camera qualification remain pending. No hardware was contacted.
+A subsequent offline bridge-evidence milestone independently passed 20/20 focused regression tests, including measurement freshness, with signed artifact and rollback checks. Development reports recorded 238 passing backend tests and 62 passing Swift tests. Native session integration subsequently passed independent offline acceptance: 41 focused Node tests and 13 Swift client/presenter tests, with signed app pairing, rollback and a packaged LayerIQ Dock icon verified. Development reports recorded 259 Node and 75 Swift passes. Actual device authorization, telemetry and camera qualification remain pending. No hardware was contacted.
 
 Read the [validation record](docs/VALIDATION.md) for scope, limitations and acceptance details. This synthetic test did not contact a printer or produce a physical part.
 
 ### Manufacturing reference and next qualification · December 27, 2026
 
-A previously successful owner-printed reference part and its exact slicer project have been preserved for later comparison. The current engineering work is integrating the independently accepted offline bridge evidence into the native session before any authenticated hardware test. The optimization goal is a **25–35% reduction in measured print cycle time without noticeable quality loss**; this is a target, not an achieved result. The original part was printed with the existing vendor slicer, not LayerIQ.
+A previously successful owner-printed reference part and its exact slicer project have been preserved for later comparison. The native offline evidence integration is accepted. Next is owner-attended preparation and read-only hardware qualification, with actual device authorization separately required. The optimization goal is a **25–35% reduction in measured print cycle time without noticeable quality loss**; this is a target, not an achieved result. The original part was printed with the existing vendor slicer, not LayerIQ.
 
 These are development milestones, not production certifications. No public binary, installer, build instructions or compatibility guarantees are available at this stage.
 
