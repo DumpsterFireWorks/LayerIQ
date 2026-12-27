@@ -59,7 +59,7 @@ The intended public offering is a **free, open-source manufacturing application*
 | AI-assisted profile review, apply and rollback | Prototype demonstrated with live AI and actual slicing |
 | Local parametric CAD | Live conversational design → validated geometry → approved revision → actual slice demonstrated |
 | Model discovery and adaptation | Live model discovery demonstrated; external import remains to qualify |
-| Printer telemetry and camera | Read-only integration under qualification |
+| Printer telemetry and camera | Offline read-only adapter independently accepted on synthetic fixtures; live connection and camera pending |
 | Physical print acceptance and adaptive calibration | Not yet publicly qualified |
 
 ### First live design-to-slice milestone · December 27, 2026
@@ -79,6 +79,10 @@ A natural-language request produced a real **30 × 20 × 8 mm calibration block 
 ### Live model discovery milestone · December 27, 2026
 
 The native Studio workspace completed an actual, explicitly enabled web search for a printable calibration cube. It displayed a sourced STL listing with creator, stated license and a manual import option. No model was downloaded or imported. The signed candidate recorded 101 passing backend tests and 31 passing Swift tests, including synthetic discovery, provenance, import and slicing checks. External model import and search-cost optimization remain to be qualified.
+
+### Offline printer integration milestone · December 27, 2026
+
+The native printer workspace and read-only adapter completed isolated, synthetic qualification for device identity, measurement freshness, connection lifecycle, failure handling, and synthetic camera frames. A separate reviewer passed all 17 focused regression cases on the corrected candidate. Development reports recorded 211 passing backend tests and 62 passing Swift tests. No real printer or camera was contacted; configured connection and hardware verification are next.
 
 Read the [validation record](docs/VALIDATION.md) for scope, limitations and acceptance details. This synthetic test did not contact a printer or produce a physical part.
 
