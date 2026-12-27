@@ -49,11 +49,15 @@ A subsequent isolated bridge-evidence candidate independently passed 20/20 focus
 
 A later independent acceptance verified owner identity-entry behavior, configuration validation and status presentation using synthetic data. The exact focused closure passed 8/8 Node and 3/3 Swift tests; signed candidate pairing and recoverable baseline checks passed. Development reported 278 Node, 82 Swift and four synthetic TLS tests; the full suites were not independently repeated. Real device identity, account authentication, broker certificate validation, measurement timestamps, temperatures and camera behavior remain unqualified. No live credentials, device or printer operation was used.
 
+## Owner-attended live M5 status demonstration
+
+The exact reviewed native candidate established an authenticated, verified encrypted connection to the supported M5 adapter. The owner confirmed the matching printer and compared both fresh device-timestamped nozzle and bed readings with the physical display; both matched. The native interface showed confirmed identity and two fresh sensors. The connection was stopped and its local listener verified closed. Print state, progress, targets, and firmware reporting remain unqualified. Camera, light, motion, heating, uploads and physical printing were not exercised. This is one attended prototype demonstration, not universal printer compatibility or a production release.
+
 ## Scope and limitations
 
 - This is one synthetic calibration part, not a benchmark of arbitrary CAD generation.
 - Geometry and slice estimates do not establish physical strength, fit, print quality or material consumption.
-- No printer was contacted and no physical part was printed in this acceptance test.
+- The original design-to-slice acceptance was synthetic. The later attended status test contacted one real printer, without printing a physical part.
 - Live model discovery is demonstrated; actual external model import, licensing review and physical suitability remain unqualified.
-- Printer connectivity, camera monitoring and calibration feedback require separate qualification.
+- Read-only identity and two temperature sensors were demonstrated on the M5; camera, light, other status fields and calibration feedback require separate qualification.
 - Public source and binary distribution remain subject to dependency licensing, security and release review.
