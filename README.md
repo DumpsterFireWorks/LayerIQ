@@ -1,58 +1,59 @@
-# LayerIQ
+<p align="center">
+  <img src="assets/layeriq-banner.png" alt="LayerIQ — Intelligent additive manufacturing, powered by Applied Intelligence" width="100%">
+</p>
 
-**Intelligent additive manufacturing.**  
-Powered by **[Applied Intelligence](https://appliedintelco.com/)**.
+<p align="center">
+  <a href="LICENSE"><img alt="Public materials: Apache 2.0" src="https://img.shields.io/badge/PUBLIC%20MATERIALS-Apache%202.0-B5D3E2?style=flat-square"></a>
+  <a href="docs/ROADMAP.md"><img alt="Status: Research prototype" src="https://img.shields.io/badge/STATUS-Research%20prototype-42576A?style=flat-square"></a>
+  <a href="docs/ARCHITECTURE.md"><img alt="Platform: Native macOS" src="https://img.shields.io/badge/PLATFORM-Native%20macOS-263746?style=flat-square"></a>
+</p>
 
-[Official website](https://appliedintelco.com/) · [Research and development](https://appliedintelco.com/research)
+<p align="center">
+  <a href="https://appliedintelco.com/">Applied Intelligence</a> ·
+  <a href="https://appliedintelco.com/research">Research</a> ·
+  <a href="docs/ROADMAP.md">Roadmap</a> ·
+  <a href="docs/VALIDATION.md">Validation</a>
+</p>
 
-[![License: Apache 2.0](https://img.shields.io/badge/public%20materials-Apache%202.0-B5D3E2.svg)](LICENSE)
-[![Status: Research prototype](https://img.shields.io/badge/status-research%20prototype-596779.svg)](docs/ROADMAP.md)
-[![Platform: macOS](https://img.shields.io/badge/platform-macOS%20%7C%20Apple%20Silicon-263746.svg)](docs/ARCHITECTURE.md)
+## From an idea to a manufacturable part
 
-LayerIQ is an experimental, native macOS manufacturing workspace that brings conversational design and intelligent slicing into a single workflow.
+LayerIQ is a native macOS manufacturing workspace that brings conversational design and intelligent slicing into one project. Start with what you need to make, develop and refine geometry, review manufacturing constraints, and prepare a print with established engineering engines.
 
-Instead of starting with a file and hundreds of machine settings, start with what you need to make. Research existing designs, develop and refine geometry, evaluate manufacturing constraints, and prepare a print using established local engineering engines.
+> Describe what you need. Engineer it together. Manufacture it.
 
-> **Describe what you need. Engineer it together. Manufacture it.**
+**Research prototype.** This public repository documents development; it does not distribute the application, installers or private source.
 
-## Two workspaces. One project.
+## The LayerIQ workspace
 
-| Studio | Slicer |
-| --- | --- |
-| Describe a manufacturing problem | Select machine, material and process profiles |
-| Discover existing printable designs with source and license information | Review and approve AI-assisted setting changes |
-| Create and revise parametric geometry | Generate actual toolpaths with OrcaSlicer |
-| Inspect a 3D model and design requirements | Review print estimates, warnings and results |
-| Evaluate manufacturing feasibility | Prepare for supervised printer integration |
+### Studio — engineering the part
 
-A shared project retains geometry, requirements and revision history so that manufacturing decisions can inform design, and design decisions can inform slicing.
+![LayerIQ Studio — native 3D workspace showing a synthetic ring test part and project requirements](assets/layeriq-studio.png)
 
-## Architecture
+Describe the problem, discover sourced models, create and revise parametric geometry, and inspect your design in a native 3D viewport.
 
-```mermaid
-flowchart TD
-    A[Native SwiftUI workspace] --> B[Shared project and revision state]
-    B --> C[Studio]
-    B --> D[Slicer]
-    C --> E[AI provider interface]
-    D --> E
-    C --> F[Local geometry engine]
-    D --> G[Validated profiles and OrcaSlicer]
-    G --> H[Printer adapter boundary]
-    H --> I[Attended hardware qualification]
-```
+### Slicer — preparing the print
 
-The design favors local deterministic geometry and slicing over AI-generated raw machine instructions. AI proposes; validated tools execute within explicit permissions.
+![LayerIQ Slicer — native manufacturing context, profile review, and proposed settings for a synthetic ring](assets/layeriq-slicer.png)
 
-See [Architecture](docs/ARCHITECTURE.md) for component responsibilities and integration boundaries.
+Review machine, material and process profiles. Evaluate AI-assisted recommendations, approve changes, generate actual OrcaSlicer toolpaths, and inspect estimates and warnings.
 
-## Development status
+<sub>Authentic screenshots of an earlier development prototype using a synthetic reference part, previously published on the Applied Intelligence website.</sub>
+
+## One connected workflow
+
+| 01 · Define | 02 · Design | 03 · Prepare | 04 · Validate |
+| --- | --- | --- | --- |
+| Requirements and sourced models | Parametric CAD and revision history | Profile review and actual slicing | Estimates, warnings and supervised hardware qualification |
+
+A shared project retains geometry, requirements and revision history. Manufacturing decisions can inform design, and design decisions can inform slicing.
+
+## Public development status
 
 LayerIQ is in private, personal-use prototype development. This public repository currently contains project documentation and governance materials, **not a downloadable application or the complete application source**.
 
 The intended public offering is a **free, open-source manufacturing application**, subject to completion, security review and third-party licensing clearance. The application itself is intended to be free; optional external AI services may require a user-provided account or API credits. Public documentation is available now, while application source and installers are not yet released.
 
-| Capability | Status |
+| Capability | Public evidence through December 27, 2026 |
 | --- | --- |
 | Native macOS interface, interactive mesh viewport and shared project revisions | Prototype demonstrated |
 | Local OrcaSlicer execution | Demonstrated with synthetic parts |
@@ -61,6 +62,9 @@ The intended public offering is a **free, open-source manufacturing application*
 | Model discovery and adaptation | Live model discovery demonstrated; external import remains to qualify |
 | Printer telemetry and camera | Owner-attended live M5 identity and fresh nozzle/bed readings demonstrated; camera and light qualification pending |
 | Physical print acceptance and adaptive calibration | Not yet publicly qualified |
+
+<details>
+<summary>December 27, 2026 — detailed development milestones and evidence</summary>
 
 ### First live design-to-slice milestone · December 27, 2026
 
@@ -86,13 +90,34 @@ The native printer workspace and read-only adapter completed isolated, synthetic
 
 A subsequent offline bridge-evidence milestone independently passed 20/20 focused regression tests, including measurement freshness, with signed artifact and rollback checks. Development reports recorded 238 passing backend tests and 62 passing Swift tests. Native session integration subsequently passed independent offline acceptance: 41 focused Node tests and 13 Swift client/presenter tests, with signed app pairing, rollback and a packaged LayerIQ Dock icon verified. Development reports recorded 259 Node and 75 Swift passes. The attended-connection preparation subsequently passed independent focused verification (8/8 Node and 3/3 Swift tests); signed app/backend pairing and rollback were verified. Development reports recorded 278 Node, 82 Swift and four synthetic TLS checks. Those offline tests did not contact hardware. A subsequent owner-attended test established authenticated live M5 status, confirmed identity and both fresh device-timestamped temperature readings matched the physical printer. No camera, light, motion, heating, upload or print commands were performed.
 
-Read the [validation record](docs/VALIDATION.md) for scope, limitations and acceptance details. This synthetic test did not contact a printer or produce a physical part.
+Read the [validation record](docs/VALIDATION.md) for scope, limitations and acceptance details. The offline synthetic tests did not contact a printer or produce a physical part; the separately attended telemetry test did contact the printer.
 
 ### Manufacturing reference and next qualification · December 27, 2026
 
 A previously successful owner-printed reference part and its exact slicer project have been preserved for later comparison. Native offline evidence integration and attended connection preparation are accepted. Owner-attended read-only identity and temperature status are demonstrated for the M5; camera and separately authorized light preparation are next. The optimization goal is a **25–35% reduction in measured print cycle time without noticeable quality loss**; this is a target, not an achieved result. The original part was printed with the existing vendor slicer, not LayerIQ.
 
 These are development milestones, not production certifications. No public binary, installer, build instructions or compatibility guarantees are available at this stage.
+
+</details>
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A[Native SwiftUI workspace] --> B[Shared project and revision state]
+    B --> C[Studio]
+    B --> D[Slicer]
+    C --> E[AI provider interface]
+    D --> E
+    C --> F[Local geometry engine]
+    D --> G[Validated profiles and OrcaSlicer]
+    G --> H[Printer adapter boundary]
+    H --> I[Attended hardware qualification]
+```
+
+The design favors local deterministic geometry and slicing over AI-generated raw machine instructions. AI proposes; validated tools execute within explicit permissions.
+
+See [Architecture](docs/ARCHITECTURE.md) for component responsibilities and integration boundaries.
 
 ## Technology
 
