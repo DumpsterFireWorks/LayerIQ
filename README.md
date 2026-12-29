@@ -23,6 +23,28 @@ LayerIQ is a native macOS manufacturing workspace that brings conversational des
 
 **Research prototype.** This public repository documents development; it does not distribute the application, installers or private source.
 
+## Development milestone · December 29, 2026
+
+**From a natural-language design requirement to an actual CAD model and OrcaSlicer output.** In an attended session, the owner asked LayerIQ to make a 40 × 20 × 4 mm mounting plate with two 5.5 mm through-holes spaced 28 mm center-to-center and rounded corners. Studio generated a real local CAD solid, presented it for review, and accepted the owner's explicit Apply action. The approved design then carried directly into Slicer.
+
+![Actual LayerIQ Studio screenshot: generated mounting plate, owner prompt and applied design revision](assets/layeriq-live-mounting-plate-20261229.png)
+
+![Actual LayerIQ Studio screenshot: wireframe and local geometry verification for the same mounting plate](assets/layeriq-live-geometry-checks-20261229.png)
+
+<sub>Original owner-captured native application screenshots, December 29, 2026. Not mockups or AI-generated product imagery. The geometry checks report a closed 3,044-triangle mesh, 40 × 20 × 4 mm bounds and an enclosed volume of approximately 2,979 mm³.</sub>
+
+The first actual local OrcaSlicer run was followed by a live AI settings review, owner approval and a second actual slice.
+
+| Recorded estimate | Initial slice | Revised slice |
+| --- | ---: | ---: |
+| Print duration | 14m 38s | 12m 02s |
+| Filament | 2.57 g | 3.11 g |
+| Layers | 33 | 20 |
+
+These are estimates from generated G-code, not measured print times. The revised settings changed both layer height and infill, so this is not a like-for-like quality or optimization benchmark. The mounting plate was **not printed**: the build-plate and material selection needs confirmation, and the native Mac-to-iPhone printer-ready handoff is still being qualified. The existing companion has demonstrated an owner-assisted AnkerMake file handoff in private testing.
+
+[Read the detailed attended validation record](docs/VALIDATION.md#december-29-attended-mounting-plate).
+
 ## The LayerIQ workspace
 
 ### Studio — engineering the part
@@ -53,10 +75,10 @@ LayerIQ is in private, personal-use prototype development. This public repositor
 
 The intended public offering is a **free, open-source manufacturing application**, subject to completion, security review and third-party licensing clearance. The application itself is intended to be free; optional external AI services may require a user-provided account or API credits. Public documentation is available now, while application source and installers are not yet released.
 
-| Capability | Public evidence through December 27, 2026 |
+| Capability | Public evidence through December 29, 2026 |
 | --- | --- |
 | Native macOS interface, interactive mesh viewport and shared project revisions | Prototype demonstrated |
-| Local OrcaSlicer execution | Demonstrated with synthetic parts |
+| Local OrcaSlicer execution | Actual slices verified for the owner-generated mounting plate and earlier reference parts |
 | AI-assisted profile review, apply and rollback | Prototype demonstrated with live AI and actual slicing |
 | Local parametric CAD | Live conversational design → validated geometry → approved revision → actual slice demonstrated |
 | Model discovery and adaptation | Live model discovery demonstrated; external import remains to qualify |
@@ -138,9 +160,9 @@ One product, one shared engineering core, multiple native interfaces.
 | --- | --- |
 | macOS | Complete and qualify the native Studio and Slicer application first |
 | Windows | Native desktop variant with shared project format, engineering services and validated feature parity |
-| iPhone / iPad | Exploratory printer companion for secure status, camera, progress, notifications, and qualified controls |
+| iPhone / iPad | Private iPhone file-handoff prototype demonstrated using the manufacturer's app; native Mac-to-iPhone handoff and other capabilities remain under development |
 
-Platform expansion follows macOS acceptance and printer qualification. Windows and mobile are roadmap items, not released applications. Future manufacturing feedback will compare known-good quality baselines with actual print cycle time and measured results, without treating slicer estimates as physical validation.
+Platform expansion follows macOS acceptance and printer qualification. Windows and mobile are not publicly released applications. Future manufacturing feedback will compare known-good quality baselines with actual print cycle time and measured results, without treating slicer estimates as physical validation.
 
 ## Roadmap and participation
 
