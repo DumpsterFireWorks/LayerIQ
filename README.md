@@ -1,6 +1,15 @@
 <p align="center">
-  <img src="assets/layeriq-banner.png" alt="LayerIQ — Intelligent additive manufacturing, powered by Applied Intelligence" width="100%">
+  <img src="assets/layeriq-icon.png" alt="LayerIQ logo" width="112">
 </p>
+
+<h1 align="center">LayerIQ</h1>
+<h3 align="center">AI-Powered 3D Printing</h3>
+
+<p align="center"><strong>Tell it what you want to print.</strong><br>
+Create models. Simplify settings. Print smarter.<br>
+For your first print or your thousandth.</p>
+
+<p align="center">A free, open-source initiative · Powered by Applied Intelligence</p>
 
 <p align="center">
   <a href="LICENSE"><img alt="Public materials: Apache 2.0" src="https://img.shields.io/badge/PUBLIC%20MATERIALS-Apache%202.0-B5D3E2?style=flat-square"></a>
@@ -15,13 +24,41 @@
   <a href="docs/VALIDATION.md">Validation</a>
 </p>
 
-## From an idea to a manufacturable part
+## 3D printing should be for everyone
 
-LayerIQ is a native macOS manufacturing workspace that brings conversational design and intelligent slicing into one project. Start with what you need to make, develop and refine geometry, review manufacturing constraints, and prepare a print with established engineering engines.
+Ever opened a slicer and wondered what all those settings actually mean? LayerIQ is being built for people who want to make things without having to become CAD designers or slicing experts first.
 
-> Describe what you need. Engineer it together. Manufacture it.
+Describe what you want to print, bring an existing model, or get help finding one. AI helps you create a design, understand your printing options, and choose settings based on what matters to you: appearance, strength, time, material, or a combination of them. Review the recommendation before anything changes.
 
-**Research prototype.** This public repository documents development; it does not distribute the application, installers or private source.
+- **New to 3D printing?** Use ordinary language instead of learning hundreds of settings before your first print.
+- **Already an experienced maker?** Keep the precision and control you expect from a real slicer. Expert controls are part of the product direction, not a separate application.
+- **Working with what you have?** The goal is to respect your printer, available filament and budget, with practical warnings when material or settings may be unsuitable.
+- **Want to help build it?** Tell us what's confusing, what wastes your time, and what your current slicer doesn't do well. Beginners, hobbyists, makers, educators and experienced users all have a place here.
+
+> Other slicers start with a model. LayerIQ can start with a conversation.
+
+**In active development.** LayerIQ is intended to be free and open source. This repository currently contains public project documentation and real development evidence, not a downloadable application or complete application source. External AI services may require your own account or API credits.
+
+## Join the 3D printing community
+
+Help shape what LayerIQ becomes. No engineering degree or programming experience required.
+
+- [Share an idea or report a problem](https://github.com/DumpsterFireWorks/LayerIQ/issues)
+- [Start or join a community discussion](https://github.com/DumpsterFireWorks/LayerIQ/discussions)
+- [Explore the roadmap](docs/ROADMAP.md)
+- [Read the contribution guidelines](CONTRIBUTING.md)
+
+What would make your next print easier? We'd especially like to hear from people who are new to 3D printing, have struggled with slicer settings, or want to create something without learning conventional CAD.
+
+## What we're building
+
+**Studio:** Tell LayerIQ what you want to make, discover existing models, or work with your own files. The current prototype demonstrates conversational generation of supported parametric shapes; more complex creative designs and photo-assisted workflows are future goals.
+
+**Slicer:** Get AI-assisted setting recommendations and real local slicing through OrcaSlicer. Review proposed changes, estimates and warnings instead of blindly accepting a preset.
+
+**Printer companion:** Work toward convenient phone-based monitoring and supported printer controls. Hardware integration is qualified individually; no universal compatibility is claimed.
+
+The goal is an approachable 3D printing experience with serious engineering underneath it. AI assists; the user remains in control.
 
 ## Development milestone · December 29, 2026
 
@@ -47,15 +84,15 @@ These are estimates from generated G-code, not measured print times. The revised
 
 ## The LayerIQ workspace
 
-### Studio — engineering the part
+### Studio — create your model
 
 ![LayerIQ Studio — native 3D workspace showing a synthetic ring test part and project requirements](assets/layeriq-studio.png)
 
-Describe the problem, discover sourced models, create and revise parametric geometry, and inspect your design in a native 3D viewport.
+Describe what you want to make, discover sourced models, create and revise supported parametric designs, and inspect your model in a native 3D viewport.
 
 ### Slicer — preparing the print
 
-![LayerIQ Slicer — native manufacturing context, profile review, and proposed settings for a synthetic ring](assets/layeriq-slicer.png)
+![LayerIQ Slicer — native print preparation, profile review, and proposed settings for a synthetic ring](assets/layeriq-slicer.png)
 
 Review machine, material and process profiles. Evaluate AI-assisted recommendations, approve changes, generate actual OrcaSlicer toolpaths, and inspect estimates and warnings.
 
@@ -67,13 +104,13 @@ Review machine, material and process profiles. Evaluate AI-assisted recommendati
 | --- | --- | --- | --- |
 | Requirements and sourced models | Parametric CAD and revision history | Profile review and actual slicing | Estimates, warnings and supervised hardware qualification |
 
-A shared project retains geometry, requirements and revision history. Manufacturing decisions can inform design, and design decisions can inform slicing.
+Your model, design requirements, revisions and print settings stay together in one project. You can refine a design without starting the entire print-preparation process over.
 
 ## Public development status
 
 LayerIQ is in private, personal-use prototype development. This public repository currently contains project documentation and governance materials, **not a downloadable application or the complete application source**.
 
-The intended public offering is a **free, open-source manufacturing application**, subject to completion, security review and third-party licensing clearance. The application itself is intended to be free; optional external AI services may require a user-provided account or API credits. Public documentation is available now, while application source and installers are not yet released.
+The intended public offering is a **free, open-source 3D printing application**, subject to completion, security review and third-party licensing clearance. The application itself is intended to be free; optional external AI services may require a user-provided account or API credits. Public documentation is available now, while application source and installers are not yet released.
 
 | Capability | Public evidence through December 29, 2026 |
 | --- | --- |
@@ -114,7 +151,7 @@ A subsequent offline bridge-evidence milestone independently passed 20/20 focuse
 
 Read the [validation record](docs/VALIDATION.md) for scope, limitations and acceptance details. The offline synthetic tests did not contact a printer or produce a physical part; the separately attended telemetry test did contact the printer.
 
-### Manufacturing reference and next qualification · December 27, 2026
+### Print quality reference and next qualification · December 27, 2026
 
 A previously successful owner-printed reference part and its exact slicer project have been preserved for later comparison. Native offline evidence integration and attended connection preparation are accepted. Owner-attended read-only identity and temperature status are demonstrated for the M5; camera and separately authorized light preparation are next. The optimization goal is a **25–35% reduction in measured print cycle time without noticeable quality loss**; this is a target, not an achieved result. The original part was printed with the existing vendor slicer, not LayerIQ.
 
@@ -160,13 +197,14 @@ One product, one shared engineering core, multiple native interfaces.
 | --- | --- |
 | macOS | Complete and qualify the native Studio and Slicer application first |
 | Windows | Native desktop variant with shared project format, engineering services and validated feature parity |
-| iPhone / iPad | Private iPhone file-handoff prototype demonstrated using the manufacturer's app; native Mac-to-iPhone handoff and other capabilities remain under development |
+| iPhone | Printer monitoring and qualified controls are the goal. Private file-handoff prototype demonstrated using the manufacturer's app; native Mac-to-iPhone handoff remains under development |
+| iPad | Future standalone, full-featured local slicer, without requiring a desktop computer or mandatory cloud slicing; after the iPhone companion is working. Feasibility, licensing and distribution still require review |
 
-Platform expansion follows macOS acceptance and printer qualification. Windows and mobile are not publicly released applications. Future manufacturing feedback will compare known-good quality baselines with actual print cycle time and measured results, without treating slicer estimates as physical validation.
+Platform expansion follows macOS acceptance and printer qualification. Windows and mobile are not publicly released applications. Bambu Lab is a priority for future community-facing printer compatibility, while the existing AnkerMake M5 provides development and test experience. Specific Bambu models, firmware and permitted integration paths remain unqualified. Future print optimization will compare known-good quality baselines with measured print times and results, without treating slicer estimates as physical validation.
 
-## Roadmap and participation
+## Project documentation
 
-Read the [roadmap](docs/ROADMAP.md), [contribution guidelines](CONTRIBUTING.md) and [security policy](SECURITY.md). Public issue reports and design feedback are welcome; please do not attach secrets, private printer credentials, personal photos or unlicensed model files.
+Read the [roadmap](docs/ROADMAP.md), [contribution guidelines](CONTRIBUTING.md) and [security policy](SECURITY.md). Public feedback, feature requests, accessibility suggestions and practical printing experiences are welcome. Please do not attach secrets, private printer credentials, personal photos or unlicensed model files.
 
 ## License
 
