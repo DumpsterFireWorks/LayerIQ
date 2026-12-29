@@ -1,12 +1,8 @@
 <p align="center">
-  <img src="assets/layeriq-icon.png" alt="LayerIQ logo" width="112">
+  <img src="assets/layeriq-community-banner.png" alt="LayerIQ — AI-Powered 3D Printing. Tell it what you want to print." width="100%">
 </p>
 
-<h1 align="center">LayerIQ</h1>
-<h3 align="center">AI-Powered 3D Printing</h3>
-
-<p align="center"><strong>Tell it what you want to print.</strong><br>
-Create models. Simplify settings. Print smarter.<br>
+<p align="center">Create models. Simplify settings. Print smarter.<br>
 For your first print or your thousandth.</p>
 
 <p align="center">A free, open-source initiative · Powered by Applied Intelligence</p>
