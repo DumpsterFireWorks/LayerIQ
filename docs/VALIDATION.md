@@ -52,7 +52,7 @@ The native Slicer first generated local G-code using the working profile, then t
 
 The private G-code itself is not published. Both files contained an unconfirmed 35 °C bed setting; neither was sent to or printed by the printer. This deliberately stops at verified design, AI-assisted settings review and actual local slice. Physical quality, fit, print duration, native Mac-to-iPhone delivery and general printer compatibility are not established by this test.
 
-The owner identified actionable improvements: native plate/material selection, clearer slice results and toolpath feedback, wheel zoom, and a native printer-ready iPhone handoff. An optional Expert Mode is implemented in the subsequent D5 candidate, pending attended acceptance.
+The owner identified actionable improvements: native plate/material selection, clearer slice results and toolpath feedback, wheel zoom, and a native printer-ready iPhone handoff. The subsequent D5 candidate exposes a small set of manual controls; the owner-attended review below defines the remaining Expert Mode work.
 
 ## December 29 — completed twin-boss mounting-base print
 
@@ -76,10 +76,26 @@ The signed macOS candidate passed an independent offline review: 52 focused test
 | --- | --- |
 | A — Interactive preview before accepting | Accepted in earlier attended test |
 | B — Natural revisions that preserve unchanged dimensions | Accepted in earlier attended test |
-| C — Dictation pause retention and improved local voice choices | Owner accepted dictation and Heart/Bella voice samples; combined in-app playback retest pending |
-| D — Simplified slicing and Expert Mode | Implemented and independently tested offline; attended acceptance pending |
+| C — Dictation pause retention and improved local voice choices | Heart/Bella playback approved in D5; dictation pause regression reopened |
+| D — Simplified slicing and Expert Mode | Guided priorities and manual applied slice demonstrated in D5; full Expert Mode and final acceptance open |
 
 The candidate makes it possible to begin with an ordinary request, review a real design proposal and choose better finish, strength, speed or less material. Expert controls expose selected process settings for reviewed changes. The working-profile estimates are not physical print qualifications; the fixed M5 USB/iPhone reference export uses separate settings. Physical mouse behavior, in-app voice and the combined workflow are part of the next attended test. No new paid AI calls, physical prints, or application release were part of this offline review.
+
+## December 30 — owner-attended D5 session
+
+The exact signed candidate was launched on the owner's Mac. This session used an existing 135 × 85 × 18 mm tray and local slicing. The following are owner observations and actual app-screen evidence, not substitute synthetic tests.
+
+| Check | Observed result |
+| --- | --- |
+| Guided priorities | Four options visible; owner confirmed selectable reviews including better finish (0.15 → 0.12 mm layers) and less material (15% → 10% infill) |
+| Manual settings | Wall count changed from 3 to 4; app displayed a ready slice estimate: 1h 44m 42s, 47.39 g, 120 layers |
+| Local speech playback | Owner approved Heart and Bella when played inside the application |
+| Native dictation pause | Failed: earlier utterance was discarded when the speaker paused and continued; correction and attended retest required |
+| Home screen layout | Owner rejected visual alignment; center the composer and improve voice-control integration |
+| Expert coverage and inspection | Owner rejected the small manual settings panel as insufficient; real layer-by-layer toolpaths and advanced support controls remain absent |
+| Undo after the test | Requested; restoration not independently confirmed in this session |
+
+No physical print was started. Estimates are not measured print results. The current preview shows the model rather than actual toolpaths; the working-profile slice remains unqualified for printing, and USB/iPhone export still uses a separate fixed M5 reference profile. The prior two design milestones retain acceptance. The previously accepted voice milestone is reopened for the dictation defect, and the fourth milestone is not finally accepted. No claim of Bambu Studio feature parity or Bambu printer qualification is made.
 
 ## Regression evidence
 
