@@ -12,9 +12,15 @@ LayerIQ is designed as one native application with two workspaces and one shared
 | Studio | Research and design proposals, parametric geometry and mesh inspection |
 | Geometry engine | Deterministic local construction and export; STL by default, optional STEP |
 | Slicer | Printer/filament/process profiles, reviewable changes, toolpath preparation |
-| OrcaSlicer | Deterministic slicing and real output statistics |
+| OrcaSlicer / Bambu Studio source foundation | Existing verified prototype uses OrcaSlicer; approved migration qualifies Bambu-derived Prepare/Preview, actual slicing and toolpath rendering separately before replacing it |
 | Printer adapter | Individually qualified telemetry and hardware capabilities |
 | AI providers | Structured reasoning and proposals; no unrestricted command execution |
+
+## Approved workspace migration — December 30, 2026
+
+Use the actual pinned Bambu Studio source for the advanced slicer workspace instead of independently reimplementing its settings and toolpath visualization. The existing validated LayerIQ Studio, local CAD geometry engine, project/revision identity, explicit review and Apply, providers, and Heart/Bella voice remain authoritative and are preserved until integration is qualified. The B3 isolated signed fixture demonstrated source-built Prepare/Preview and actual GPU layer rendering under automated control. B4 targets manual operability; integrated conversation is a later gate. No vendor plugin is copied, no direct printer connection is implied by a profile, and no public source or installer is released by this documentation.
+
+The agent must stay available across Studio, Prepare and Preview, including Expert Mode. Route model selections and intent through typed, revision-bound tools; preserve the current profile and project while reviewing actual geometry/settings proposals; invalidate dependent output after accepted geometry or setting changes. Appearance previews are distinct from physical material settings. Keep actual per-file output digests, since repeated slices can differ.
 
 ## Design-to-manufacture flow
 
