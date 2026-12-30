@@ -50,7 +50,7 @@ What would make your next print easier? We'd especially like to hear from people
 
 **Studio:** Tell LayerIQ what you want to make, discover existing models, or work with your own files. The current prototype demonstrates conversational generation of supported parametric shapes; more complex creative designs and photo-assisted workflows are future goals.
 
-**Slicer:** Get AI-assisted setting recommendations and real local slicing through OrcaSlicer. Review proposed changes, estimates and warnings instead of blindly accepting a preset.
+**Slicer:** The existing prototype uses real local OrcaSlicer execution; the next workspace is being built on the actual Bambu Studio source foundation to retain familiar advanced controls and real toolpath inspection. AI assistance remains central in both beginner and expert workflows, with reviewable changes, estimates and warnings.
 
 **Printer companion:** Work toward convenient phone-based monitoring and supported printer controls. Hardware integration is qualified individually; no universal compatibility is claimed.
 
@@ -63,6 +63,8 @@ The goal is an approachable 3D printing experience with serious engineering unde
 The December 30 experience-first D5 candidate passed 52 independently rerun focused tests and three native harnesses, including six real offline Orca slices. It brings conversational requests, review-before-acceptance, local voice choices and simple print priorities together with Expert Mode. During the December 30 owner-attended D5 session, the four guided slicing priorities and an actual manually adjusted slice were demonstrated, and local Heart/Bella playback was approved. A D5 speech-recognition regression discarded earlier dictated words. The signed D6 correction passed 29 independently rerun focused tests, and the owner confirmed physical pause retention and spoken correction in the running app. D7 then corrected the Home alignment (independently verified for three window widths), and the owner accepted the updated appearance on the actual monitor. Three experience milestones are accepted again; file-menu discoverability, full expert controls, real layer-by-layer toolpath inspection, and final slicing acceptance remain open.
 
 [Physical print evidence](docs/VALIDATION.md#december-29--completed-twin-boss-mounting-base-print) · [D5/D6 attended results](docs/VALIDATION.md#december-30--owner-attended-d6-dictation) · [Updated roadmap](docs/ROADMAP.md)
+
+The subsequent Bambu-derived B1–B3 foundation gates verified mesh interchange, a source-built ARM64 slicer, and a signed offline native GUI with actual rendered M5 toolpath layers. B3 was an instrumented fixture, not a manually usable or AI-integrated release. B4 is in development; the accepted LayerIQ prototype remains preserved. The product's central vision remains a continuous agent-guided design and printing conversation, not a reskinned slicer. [Experience-first roadmap](docs/ROADMAP.md#the-interactive-3d-printing-experience--product-north-star).
 
 ## Earlier development milestone · December 29, 2026
 
