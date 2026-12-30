@@ -9,11 +9,17 @@ This is a gated research roadmap, not a release schedule. Progress is measured b
 | C — Conversational Studio | Live request produces a valid local CAD result; revisions retain parameters, provenance and exportable mesh | Live design-to-slice workflow demonstrated on synthetic fixture |
 | D — Model discovery | Licensed model search, user-approved imports, source attribution and safe file validation | Live sourced search demonstrated; synthetic import tested; external-file import acceptance pending |
 | E — Read-only printer | Authenticated model/firmware/status and camera access on a qualified printer; no motion or heating | Owner-attended authenticated M5 identity and two fresh device-timestamped temperature readings matched the physical display; camera, firmware reporting and light qualification pending |
-| F — Attended manufacture | Explicitly approved print transfer and execution; physical measurements and results | Planned |
+| F — Attended manufacture | Explicitly approved print transfer and execution; physical measurements and results | One completed AnkerMake M5 twin-boss USB print documented; broader qualification pending |
 | G — Feedback | Compare measured outcomes and bounded calibration recommendations; preserve history | Owner reference captured; target 25–35% measured cycle-time improvement without noticeable quality loss remains unqualified |
-| H — macOS release candidate | Complete and qualify the native desktop workflow, including representative physical prints and release checks | Planned; first platform priority |
+| H — macOS release candidate | Complete and qualify the native desktop workflow, including representative physical prints and release checks | In progress; D5 experience candidate independently reviewed, attended acceptance pending |
 | I — Windows desktop | Native Windows interface with shared engineering core, matching project format, manufacturing capabilities and visual identity; qualify platform-specific dependencies and hardware access | Approved direction; after macOS acceptance |
 | J — Mobile companion | iPhone/iPad companion for supported printers: secure remote status, camera, progress, notifications, and qualified user-approved pause/cancel; project and design review | Exploratory; after desktop and printer-control qualification |
+
+## Experience-first development — December 30, 2026
+
+The immediate macOS experience has four acceptance milestones: interactive preview before acceptance, natural design revisions, conversational voice and simplified slicing with Expert Mode. Three milestones have owner acceptance; the fourth is pending an attended test of the signed D5 candidate. See the [independent review summary](VALIDATION.md#december-30--experience-first-d5-candidate).
+
+After this combined acceptance, extend creative design beyond basic parametric shapes, add photo and reference-image workflows, strengthen sourced research and natural clarification, and develop genuine layer-by-layer toolpath inspection. Preserve the validated engineering tools and explicit user review. Optimize quality, speed and material using measured physical outcomes, then qualify additional printer families and platform variants. None of these future capabilities is implied by the current candidate.
 
 ## Platform strategy
 
