@@ -141,3 +141,13 @@ The exact reviewed native candidate established an authenticated, verified encry
 - Live model discovery is demonstrated; actual external model import, licensing review and physical suitability remain unqualified.
 - Read-only identity and two temperature sensors were demonstrated on the M5; camera, light, other status fields and calibration feedback require separate qualification.
 - Public source and binary distribution remain subject to dependency licensing, security and release review.
+
+
+## December 30 — Bambu source foundation B1–B3 (private engineering checks)
+
+- B1: a revision-bound 135 × 85 × 18 mm tray with 2,044 oriented faces transferred into the installed official Bambu CLI for an offline slice. This did not prove a source-built workspace.
+- B2: compiled pinned Bambu Studio v02.09.02.65 (upstream revision 7aff212e8ab491fb29065973e65de5e5fe0918b8) ARM64 GUI and slicer engine from source, using workspace-local build dependencies. Two real offline slices and headless 90-layer slider navigation passed. The development bundle did not pass strict signing at this gate.
+- B3: a uniquely identified, ad hoc signed and strictly verified isolated native GUI test host completed two scripted sessions. The real Anker M5 bed, Normal/Advanced controls, 3-to-4-wall reviewed replay, actual GUI slice and GPU-rendered layer slider positions 1, 45, 90 and 24 were captured. Independent review confirmed archive signature, artifact hashes, logs and screenshots. Three walls: estimated 1h13m20s and 48.34 g. Four walls: estimated 1h18m04s and 48.55 g. Both contained 90 extrusion layers. These are estimates, not physical results. The test plate temperature is unqualified; no printer was contacted or used.
+- B3 remains an instrumented test host, not a manually operable release or integrated AI. The existing accepted LayerIQ D7 candidate, prior rollback and installed vendor app were preserved. B4 manual interaction is in development. Later integration must retain actual LayerIQ Studio, CAD, voice, shared project and review-before-Apply experience.
+
+Application source, private build artifacts and G-code are not published here. No claim of hardware compatibility or affiliation is implied.
