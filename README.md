@@ -27,7 +27,7 @@ Ever opened a slicer and wondered what all those settings actually mean? LayerIQ
 Describe what you want to print, bring an existing model, or get help finding one. AI helps you create a design, understand your printing options, and choose settings based on what matters to you: appearance, strength, time, material, or a combination of them. Review the recommendation before anything changes.
 
 - **New to 3D printing?** Use ordinary language instead of learning hundreds of settings before your first print.
-- **Already an experienced maker?** Keep the precision and control you expect from a real slicer. Expert controls are part of the current development candidate, not a separate application.
+- **Already an experienced maker?** Keep the precision and control you expect from a real slicer. The current candidate exposes basic reviewed manual controls; the goal is a full, familiar expert workspace with AI still available.
 - **Working with what you have?** The goal is to respect your printer, available filament and budget, with practical warnings when material or settings may be unsuitable.
 - **Want to help build it?** Tell us what's confusing, what wastes your time, and what your current slicer doesn't do well. Beginners, hobbyists, makers, educators and experienced users all have a place here.
 
@@ -60,9 +60,9 @@ The goal is an approachable 3D printing experience with serious engineering unde
 
 **A real AI-designed part, sliced by LayerIQ and physically printed.** On December 29, the owner completed a twin-boss mounting base on an AnkerMake M5 using LayerIQ-generated G-code exported via USB. The printer reported 31 min 57 sec against a 32 min 59 sec estimate. Caliper readings were 40.05 mm, 24.03 mm and 9.99 mm compared with nominal dimensions of 40 mm, 24 mm and 10 mm respectively. The owner reported excellent surface finish and bed adhesion. This is one demonstrated physical print, not a claim of general printer compatibility or certified dimensional accuracy.
 
-The December 30 experience-first D5 candidate passed 52 independently rerun focused tests and three native harnesses, including six real offline Orca slices. It brings conversational requests, review-before-acceptance, local voice choices and simple print priorities together with Expert Mode. Three of four experience milestones are accepted; the combined attended acceptance remains pending.
+The December 30 experience-first D5 candidate passed 52 independently rerun focused tests and three native harnesses, including six real offline Orca slices. It brings conversational requests, review-before-acceptance, local voice choices and simple print priorities together with Expert Mode. During the December 30 owner-attended D5 session, the four guided slicing priorities and an actual manually adjusted slice were demonstrated, and local Heart/Bella playback was approved. A speech-recognition pause discarded earlier dictated words, so the voice milestone is reopened for correction. Full expert controls, real layer-by-layer toolpath inspection, and final attended acceptance remain open. Two earlier design milestones retain their acceptance.
 
-[Physical print evidence and D5 validation summary](docs/VALIDATION.md#december-29--completed-twin-boss-mounting-base-print) · [Updated roadmap](docs/ROADMAP.md)
+[Physical print evidence](docs/VALIDATION.md#december-29--completed-twin-boss-mounting-base-print) · [D5 attended results](docs/VALIDATION.md#december-30--owner-attended-d5-session) · [Updated roadmap](docs/ROADMAP.md)
 
 ## Earlier development milestone · December 29, 2026
 
@@ -125,7 +125,7 @@ The intended public offering is a **free, open-source 3D printing application**,
 | Model discovery and adaptation | Live model discovery demonstrated; external import remains to qualify |
 | Printer telemetry and camera | Owner-attended live M5 identity and fresh nozzle/bed readings demonstrated; camera and light qualification pending |
 | Physical print acceptance | One completed M5 USB print; three measured dimensions and actual elapsed time documented; broader qualification pending |
-| Experience-first D5 | Signed candidate independently reviewed offline; attended acceptance pending |
+| Experience-first D5 | Four priorities, manual slice and local Heart/Bella playback demonstrated; dictation regression and final acceptance open |
 | Adaptive calibration | Not yet qualified |
 
 <details>
@@ -206,7 +206,7 @@ One product, one shared engineering core, multiple native interfaces.
 | iPhone | Printer monitoring and qualified controls are the goal. Private file-handoff prototype demonstrated using the manufacturer's app; native Mac-to-iPhone handoff remains under development |
 | iPad | Future standalone, full-featured local slicer, without requiring a desktop computer or mandatory cloud slicing; after the iPhone companion is working. Feasibility, licensing and distribution still require review |
 
-Platform expansion follows macOS acceptance and printer qualification. Windows and mobile are not publicly released applications. Bambu Lab is a priority for future community-facing printer compatibility, while the existing AnkerMake M5 provides development and test experience. Specific Bambu models, firmware and permitted integration paths remain unqualified. Future print optimization will compare known-good quality baselines with measured print times and results, without treating slicer estimates as physical validation.
+Platform expansion follows macOS acceptance and printer qualification. Windows and mobile are not publicly released applications. Bambu Studio’s familiar settings and workflow are an independent design reference for the planned expert workspace, while LayerIQ retains its native Apple visual identity, integrated AI and separate AnkerMake M5 support. The objective includes compatible factory presets and editable/importable user profiles; the current prototype is not yet at that level. Specific Bambu models, firmware and permitted integration paths remain unqualified. Future print optimization will compare known-good quality baselines with measured print times and results, without treating slicer estimates as physical validation.
 
 ## Project documentation
 
