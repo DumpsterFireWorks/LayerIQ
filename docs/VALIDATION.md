@@ -101,6 +101,10 @@ No physical print was started. Estimates are not measured print results. The cur
 
 The signed D6 candidate corrected the D5 buffer/recognition regression. The focused independent rerun passed 29 tests; the candidate signature, 33 paired backend files, 19 voice runtime assets and D5 rollback were verified. The owner confirmed the same physical pause test no longer deleted text. In a subsequent natural spoken correction, the owner said “I want to build” and then “wait, I want to make”; the app corrected the wording instead of restarting the draft. The owner also reported a pause of approximately five to ten seconds followed by resumed speech without losing earlier text. Heart and Bella were previously approved in the actual D5 app and their runtime was preserved. This is owner-attended evidence, not a claim of perfect speech recognition or exhaustive physical stress testing. No new print was started. The voice milestone is accepted again; the independent expert slicer and toolpath work remains open.
 
+## December 30 — owner-attended D7 Home layout
+
+The signed D7 candidate changed only native presentation and a test harness. Independent verification checked the signature, paired backend, unchanged voice assets and D6 rollback. Remeasurement of genuine native hidden-window captures at logical widths of 1000, 1290 and 1925 points found zero horizontal centering error across 12 D7 state/width combinations. The former 430-point offset at 1925 was eliminated. The owner accepted the Home appearance on the actual monitor, then identified a first-time usability gap: File-menu model/project import and project export were not discoverable. That workflow is not yet qualified. No new print or paid request was part of the layout validation.
+
 ## Regression evidence
 
 The corrected Gate D build recorded 85 passing Node.js tests and 25 passing Swift tests in its development reports. The live workflow was subsequently exercised by a separate acceptance agent through the native interface. A real integration defect involving stale tool instructions was identified and corrected before live acceptance.
