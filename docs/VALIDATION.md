@@ -76,7 +76,7 @@ The signed macOS candidate passed an independent offline review: 52 focused test
 | --- | --- |
 | A — Interactive preview before accepting | Accepted in earlier attended test |
 | B — Natural revisions that preserve unchanged dimensions | Accepted in earlier attended test |
-| C — Dictation pause retention and improved local voice choices | Heart/Bella playback approved in D5; dictation pause regression reopened |
+| C — Dictation pause retention and improved local voice choices | Heart/Bella playback approved in D5; physical pause retention and correction passed in D6 |
 | D — Simplified slicing and Expert Mode | Guided priorities and manual applied slice demonstrated in D5; full Expert Mode and final acceptance open |
 
 The candidate makes it possible to begin with an ordinary request, review a real design proposal and choose better finish, strength, speed or less material. Expert controls expose selected process settings for reviewed changes. The working-profile estimates are not physical print qualifications; the fixed M5 USB/iPhone reference export uses separate settings. Physical mouse behavior, in-app voice and the combined workflow are part of the next attended test. No new paid AI calls, physical prints, or application release were part of this offline review.
@@ -95,7 +95,11 @@ The exact signed candidate was launched on the owner's Mac. This session used an
 | Expert coverage and inspection | Owner rejected the small manual settings panel as insufficient; real layer-by-layer toolpaths and advanced support controls remain absent |
 | Undo after the test | Requested; restoration not independently confirmed in this session |
 
-No physical print was started. Estimates are not measured print results. The current preview shows the model rather than actual toolpaths; the working-profile slice remains unqualified for printing, and USB/iPhone export still uses a separate fixed M5 reference profile. The prior two design milestones retain acceptance. The previously accepted voice milestone is reopened for the dictation defect, and the fourth milestone is not finally accepted. No claim of Bambu Studio feature parity or Bambu printer qualification is made.
+No physical print was started. Estimates are not measured print results. The current preview shows the model rather than actual toolpaths; the working-profile slice remains unqualified for printing, and USB/iPhone export still uses a separate fixed M5 reference profile. The prior two design milestones retain acceptance. The previously accepted voice milestone was reopened for the dictation defect; the subsequent D6 retest below passed. The fourth milestone is not finally accepted. No claim of Bambu Studio feature parity or Bambu printer qualification is made.
+
+## December 30 — owner-attended D6 dictation
+
+The signed D6 candidate corrected the D5 buffer/recognition regression. The focused independent rerun passed 29 tests; the candidate signature, 33 paired backend files, 19 voice runtime assets and D5 rollback were verified. The owner confirmed the same physical pause test no longer deleted text. In a subsequent natural spoken correction, the owner said “I want to build” and then “wait, I want to make”; the app corrected the wording instead of restarting the draft. The owner reported no deletion during this check. Heart and Bella were previously approved in the actual D5 app and their runtime was preserved. This is owner-attended evidence, not a claim of perfect speech recognition or exhaustive physical stress testing. No new print was started. The voice milestone is accepted again; the independent expert slicer and toolpath work remains open.
 
 ## Regression evidence
 
