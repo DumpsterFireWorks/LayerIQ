@@ -60,9 +60,9 @@ The goal is an approachable 3D printing experience with serious engineering unde
 
 **A real AI-designed part, sliced by LayerIQ and physically printed.** On December 29, the owner completed a twin-boss mounting base on an AnkerMake M5 using LayerIQ-generated G-code exported via USB. The printer reported 31 min 57 sec against a 32 min 59 sec estimate. Caliper readings were 40.05 mm, 24.03 mm and 9.99 mm compared with nominal dimensions of 40 mm, 24 mm and 10 mm respectively. The owner reported excellent surface finish and bed adhesion. This is one demonstrated physical print, not a claim of general printer compatibility or certified dimensional accuracy.
 
-The December 30 experience-first D5 candidate passed 52 independently rerun focused tests and three native harnesses, including six real offline Orca slices. It brings conversational requests, review-before-acceptance, local voice choices and simple print priorities together with Expert Mode. During the December 30 owner-attended D5 session, the four guided slicing priorities and an actual manually adjusted slice were demonstrated, and local Heart/Bella playback was approved. A speech-recognition pause discarded earlier dictated words, so the voice milestone is reopened for correction. Full expert controls, real layer-by-layer toolpath inspection, and final attended acceptance remain open. Two earlier design milestones retain their acceptance.
+The December 30 experience-first D5 candidate passed 52 independently rerun focused tests and three native harnesses, including six real offline Orca slices. It brings conversational requests, review-before-acceptance, local voice choices and simple print priorities together with Expert Mode. During the December 30 owner-attended D5 session, the four guided slicing priorities and an actual manually adjusted slice were demonstrated, and local Heart/Bella playback was approved. A D5 speech-recognition regression discarded earlier dictated words. The signed D6 correction passed 29 independently rerun focused tests, and the owner confirmed physical pause retention and spoken correction in the running app. Three experience milestones are accepted again; full expert controls, real layer-by-layer toolpath inspection, and final slicing acceptance remain open.
 
-[Physical print evidence](docs/VALIDATION.md#december-29--completed-twin-boss-mounting-base-print) · [D5 attended results](docs/VALIDATION.md#december-30--owner-attended-d5-session) · [Updated roadmap](docs/ROADMAP.md)
+[Physical print evidence](docs/VALIDATION.md#december-29--completed-twin-boss-mounting-base-print) · [D5/D6 attended results](docs/VALIDATION.md#december-30--owner-attended-d6-dictation) · [Updated roadmap](docs/ROADMAP.md)
 
 ## Earlier development milestone · December 29, 2026
 
@@ -125,7 +125,7 @@ The intended public offering is a **free, open-source 3D printing application**,
 | Model discovery and adaptation | Live model discovery demonstrated; external import remains to qualify |
 | Printer telemetry and camera | Owner-attended live M5 identity and fresh nozzle/bed readings demonstrated; camera and light qualification pending |
 | Physical print acceptance | One completed M5 USB print; three measured dimensions and actual elapsed time documented; broader qualification pending |
-| Experience-first D5 | Four priorities, manual slice and local Heart/Bella playback demonstrated; dictation regression and final acceptance open |
+| Experience-first D5/D6 | Four priorities, manual slice, local Heart/Bella playback and repaired physical dictation pause demonstrated; full slicing acceptance open |
 | Adaptive calibration | Not yet qualified |
 
 <details>
