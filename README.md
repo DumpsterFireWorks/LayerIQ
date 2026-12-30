@@ -27,7 +27,7 @@ Ever opened a slicer and wondered what all those settings actually mean? LayerIQ
 Describe what you want to print, bring an existing model, or get help finding one. AI helps you create a design, understand your printing options, and choose settings based on what matters to you: appearance, strength, time, material, or a combination of them. Review the recommendation before anything changes.
 
 - **New to 3D printing?** Use ordinary language instead of learning hundreds of settings before your first print.
-- **Already an experienced maker?** Keep the precision and control you expect from a real slicer. Expert controls are part of the product direction, not a separate application.
+- **Already an experienced maker?** Keep the precision and control you expect from a real slicer. Expert controls are part of the current development candidate, not a separate application.
 - **Working with what you have?** The goal is to respect your printer, available filament and budget, with practical warnings when material or settings may be unsuitable.
 - **Want to help build it?** Tell us what's confusing, what wastes your time, and what your current slicer doesn't do well. Beginners, hobbyists, makers, educators and experienced users all have a place here.
 
@@ -56,7 +56,15 @@ What would make your next print easier? We'd especially like to hear from people
 
 The goal is an approachable 3D printing experience with serious engineering underneath it. AI assists; the user remains in control.
 
-## Development milestone · December 29, 2026
+## Latest progress · December 30, 2026
+
+**A real AI-designed part, sliced by LayerIQ and physically printed.** On December 29, the owner completed a twin-boss mounting base on an AnkerMake M5 using LayerIQ-generated G-code exported via USB. The printer reported 31 min 57 sec against a 32 min 59 sec estimate. Caliper readings were 40.05 mm, 24.03 mm and 9.99 mm compared with nominal dimensions of 40 mm, 24 mm and 10 mm respectively. The owner reported excellent surface finish and bed adhesion. This is one demonstrated physical print, not a claim of general printer compatibility or certified dimensional accuracy.
+
+The December 30 experience-first D5 candidate passed 52 independently rerun focused tests and three native harnesses, including six real offline Orca slices. It brings conversational requests, review-before-acceptance, local voice choices and simple print priorities together with Expert Mode. Three of four experience milestones are accepted; the combined attended acceptance remains pending.
+
+[Physical print evidence and D5 validation summary](docs/VALIDATION.md#december-29--completed-twin-boss-mounting-base-print) · [Updated roadmap](docs/ROADMAP.md)
+
+## Earlier development milestone · December 29, 2026
 
 **From a natural-language design requirement to an actual CAD model and OrcaSlicer output.** In an attended session, the owner asked LayerIQ to make a 40 × 20 × 4 mm mounting plate with two 5.5 mm through-holes spaced 28 mm center-to-center and rounded corners. Studio generated a real local CAD solid, presented it for review, and accepted the owner's explicit Apply action. The approved design then carried directly into Slicer.
 
@@ -108,7 +116,7 @@ LayerIQ is in private, personal-use prototype development. This public repositor
 
 The intended public offering is a **free, open-source 3D printing application**, subject to completion, security review and third-party licensing clearance. The application itself is intended to be free; optional external AI services may require a user-provided account or API credits. Public documentation is available now, while application source and installers are not yet released.
 
-| Capability | Public evidence through December 29, 2026 |
+| Capability | Public evidence through December 30, 2026 |
 | --- | --- |
 | Native macOS interface, interactive mesh viewport and shared project revisions | Prototype demonstrated |
 | Local OrcaSlicer execution | Actual slices verified for the owner-generated mounting plate and earlier reference parts |
@@ -116,7 +124,9 @@ The intended public offering is a **free, open-source 3D printing application**,
 | Local parametric CAD | Live conversational design → validated geometry → approved revision → actual slice demonstrated |
 | Model discovery and adaptation | Live model discovery demonstrated; external import remains to qualify |
 | Printer telemetry and camera | Owner-attended live M5 identity and fresh nozzle/bed readings demonstrated; camera and light qualification pending |
-| Physical print acceptance and adaptive calibration | Not yet publicly qualified |
+| Physical print acceptance | One completed M5 USB print; three measured dimensions and actual elapsed time documented; broader qualification pending |
+| Experience-first D5 | Signed candidate independently reviewed offline; attended acceptance pending |
+| Adaptive calibration | Not yet qualified |
 
 <details>
 <summary>December 27, 2026 — detailed development milestones and evidence</summary>
