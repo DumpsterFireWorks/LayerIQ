@@ -1,4 +1,4 @@
-# Validation record — December 29, 2026
+# Validation record — December 30, 2026
 
 This is a sanitized milestone summary of internal prototype acceptance, not an independently reproducible public test suite or a production certification. The application source and private evidence remain unpublished.
 
@@ -52,7 +52,34 @@ The native Slicer first generated local G-code using the working profile, then t
 
 The private G-code itself is not published. Both files contained an unconfirmed 35 °C bed setting; neither was sent to or printed by the printer. This deliberately stops at verified design, AI-assisted settings review and actual local slice. Physical quality, fit, print duration, native Mac-to-iPhone delivery and general printer compatibility are not established by this test.
 
-The owner identified actionable improvements: native plate/material selection, clearer slice results and toolpath feedback, wheel zoom, and a native printer-ready iPhone handoff. A future optional Expert Mode will expose direct controls within the same project rather than requiring a second slicer.
+The owner identified actionable improvements: native plate/material selection, clearer slice results and toolpath feedback, wheel zoom, and a native printer-ready iPhone handoff. An optional Expert Mode is implemented in the subsequent D5 candidate, pending attended acceptance.
+
+## December 29 — completed twin-boss mounting-base print
+
+This is a separate owner-attended manufacturing exercise, not the earlier unprinted 40 × 20 mm plate. The native Studio produced a 40 × 24 × 4 mm rounded base with two raised 10 mm diameter bosses, 6 mm high, and 5.5 mm through-holes. LayerIQ generated and exported the printer-ready G-code using its previously tested M5 reference workflow. The owner transferred it by USB to the AnkerMake M5 and completed the print.
+
+| Quantity | Design or slice estimate | Actual owner evidence |
+| --- | ---: | ---: |
+| Length | 40.00 mm | 40.05 mm |
+| Width | 24.00 mm | 24.03 mm |
+| Boss outside diameter | 10.00 mm | 9.99 mm |
+| Duration | 32m 59s | 31m 57s |
+| Filament | 3.81 g | 4 g (printer display) |
+
+The owner's photographs document the completed part, printer completion screen and three caliper readings. The owner described the surface finish as the best print they had seen from this printer and reported good adhesion on a freshly cleaned plate without hairspray. These are observations from one print, not a controlled quality, strength, fit or repeatability study. No claim is made that every dimension was measured or that the duration difference is a speed improvement over another physical print.
+
+## December 30 — experience-first D5 candidate
+
+The signed macOS candidate passed an independent offline review: 52 focused tests and three native harnesses, including six real local Orca slices. The four experience milestones are tracked separately from the overall release roadmap:
+
+| Experience milestone | State |
+| --- | --- |
+| A — Interactive preview before accepting | Accepted in earlier attended test |
+| B — Natural revisions that preserve unchanged dimensions | Accepted in earlier attended test |
+| C — Dictation pause retention and improved local voice choices | Owner accepted dictation and Heart/Bella voice samples; combined in-app playback retest pending |
+| D — Simplified slicing and Expert Mode | Implemented and independently tested offline; attended acceptance pending |
+
+The candidate makes it possible to begin with an ordinary request, review a real design proposal and choose better finish, strength, speed or less material. Expert controls expose selected process settings for reviewed changes. The working-profile estimates are not physical print qualifications; the fixed M5 USB/iPhone reference export uses separate settings. Physical mouse behavior, in-app voice and the combined workflow are part of the next attended test. No new paid AI calls, physical prints, or application release were part of this offline review.
 
 ## Regression evidence
 
@@ -84,9 +111,9 @@ The exact reviewed native candidate established an authenticated, verified encry
 
 ## Scope and limitations
 
-- This is one synthetic calibration part, not a benchmark of arbitrary CAD generation.
+- The examples are bounded calibration and mounting parts, not a benchmark of arbitrary CAD generation.
 - Geometry and slice estimates do not establish physical strength, fit, print quality or material consumption.
-- The original design-to-slice acceptance was synthetic. The later attended status test contacted one real printer, without printing a physical part.
+- The original design-to-slice acceptance was synthetic. The later attended status test contacted one real printer without printing; the separate December 29 twin-boss USB print establishes one completed physical manufacturing example.
 - Live model discovery is demonstrated; actual external model import, licensing review and physical suitability remain unqualified.
 - Read-only identity and two temperature sensors were demonstrated on the M5; camera, light, other status fields and calibration feedback require separate qualification.
 - Public source and binary distribution remain subject to dependency licensing, security and release review.
