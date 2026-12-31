@@ -1,4 +1,4 @@
-# Validation record — December 30, 2026
+# Validation record — December 31, 2026
 
 This is a sanitized milestone summary of internal prototype acceptance, not an independently reproducible public test suite or a production certification. The application source and private evidence remain unpublished.
 
@@ -148,6 +148,29 @@ The exact reviewed native candidate established an authenticated, verified encry
 - B1: a revision-bound 135 × 85 × 18 mm tray with 2,044 oriented faces transferred into the installed official Bambu CLI for an offline slice. This did not prove a source-built workspace.
 - B2: compiled pinned Bambu Studio v02.09.02.65 (upstream revision 7aff212e8ab491fb29065973e65de5e5fe0918b8) ARM64 GUI and slicer engine from source, using workspace-local build dependencies. Two real offline slices and headless 90-layer slider navigation passed. The development bundle did not pass strict signing at this gate.
 - B3: a uniquely identified, ad hoc signed and strictly verified isolated native GUI test host completed two scripted sessions. The real Anker M5 bed, Normal/Advanced controls, 3-to-4-wall reviewed replay, actual GUI slice and GPU-rendered layer slider positions 1, 45, 90 and 24 were captured. Independent review confirmed archive signature, artifact hashes, logs and screenshots. Three walls: estimated 1h13m20s and 48.34 g. Four walls: estimated 1h18m04s and 48.55 g. Both contained 90 extrusion layers. These are estimates, not physical results. The test plate temperature is unqualified; no printer was contacted or used.
-- B3 remains an instrumented test host, not a manually operable release or integrated AI. The existing accepted LayerIQ D7 candidate, prior rollback and installed vendor app were preserved. B4 manual interaction is in development. Later integration must retain actual LayerIQ Studio, CAD, voice, shared project and review-before-Apply experience.
+- B3 remains an instrumented test host, not a manually operable release or integrated AI. The existing accepted LayerIQ D7 candidate, prior rollback and installed vendor app were preserved. B4 manual interaction was subsequently demonstrated on December 30; see the December 31 update below. Later integration must retain actual LayerIQ Studio, CAD, voice, shared project and review-before-Apply experience.
 
 Application source, private build artifacts and G-code are not published here. No claim of hardware compatibility or affiliation is implied.
+
+## December 31 — Bambu workspace and stock M5 wireless reference test
+
+### Desktop and AI integration
+
+- The source-built Bambu Studio workspace passed owner-attended manual import and viewport use, real upstream settings, actual slicing and interactive layer inspection. The owner accepted the appearance and familiar controls. LayerIQ's docked Studio panel now sits inside the workspace, with matched dark side-panel styling and retained LayerIQ branding.
+- A separately approved live AI request generated a new 101.6 × 127 × 18 mm tray, independently measured from its geometry and visually confirmed by the owner. The reusable Studio offline fixture exercised actual geometry review, Apply/Reject, typing and real slicing; that fixture's provider was mock and was explicitly labeled as such.
+- A reviewed P1S slice opened in installed Bambu Studio with matching estimated duration, material and 90 layers. No Bambu printer was connected or started. The app's keyboard input after canceling the handoff was retested by the owner.
+
+### Stock AnkerMake M5 reference
+
+One explicitly approved reference print used the existing [Ankerctl community fork](https://github.com/anselor/ankermake-m5-protocol/tree/88131a559fdd43105f16fb7d464e662b678cda19) on a local Linux host, not the LayerIQ slicer UI. The exact 20 mm calibration cube previously printed through USB was verified byte-for-byte before transfer. The owner signed in privately; the registered printer and LAN device identifiers matched. A temporary, tightly scoped network rule allowed the printer's return packets and was removed after the test, with the prior firewall state verified unchanged.
+
+| Recorded observation | Result |
+| --- | --- |
+| G-code payload | 914,581 bytes |
+| SHA-256 | `6619dfaf1a6682f37a2b4bf20e08a0e93abb0fcb5237a27a04e6e402096b4925` |
+| Transfer | 100%, approximately four seconds; one application-level attempt |
+| Print start reply | Success from the matched peer |
+| Physical observation | Owner reported preheating |
+| Completed wireless part / dimensional inspection | Pending as of this record |
+
+The community transfer acknowledges operations but does not establish cryptographic, job-specific readback. Physical completion, retry/failure handling and integrated LayerIQ send remain unqualified. This was not an upload-only or unattended test, and does not establish Bambu hardware compatibility. No firmware changes, camera access, public network service, private credentials or G-code files are included in this repository.

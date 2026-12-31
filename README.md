@@ -27,7 +27,7 @@ Ever opened a slicer and wondered what all those settings actually mean? LayerIQ
 Describe what you want to print, bring an existing model, or get help finding one. AI helps you create a design, understand your printing options, and choose settings based on what matters to you: appearance, strength, time, material, or a combination of them. Review the recommendation before anything changes.
 
 - **New to 3D printing?** Use ordinary language instead of learning hundreds of settings before your first print.
-- **Already an experienced maker?** Keep the precision and control you expect from a real slicer. The current candidate exposes basic reviewed manual controls; the goal is a full, familiar expert workspace with AI still available.
+- **Already an experienced maker?** Keep the precision and control you expect from a real slicer. The new Bambu Studio-based workspace reuses familiar upstream controls and actual layer inspection; AI remains available in the same workspace.
 - **Working with what you have?** The goal is to respect your printer, available filament and budget, with practical warnings when material or settings may be unsuitable.
 - **Want to help build it?** Tell us what's confusing, what wastes your time, and what your current slicer doesn't do well. Beginners, hobbyists, makers, educators and experienced users all have a place here.
 
@@ -50,13 +50,22 @@ What would make your next print easier? We'd especially like to hear from people
 
 **Studio:** Tell LayerIQ what you want to make, discover existing models, or work with your own files. The current prototype demonstrates conversational generation of supported parametric shapes; more complex creative designs and photo-assisted workflows are future goals.
 
-**Slicer:** The existing prototype uses real local OrcaSlicer execution; the next workspace is being built on the actual Bambu Studio source foundation to retain familiar advanced controls and real toolpath inspection. AI assistance remains central in both beginner and expert workflows, with reviewable changes, estimates and warnings.
+**Slicer:** The original prototype used local OrcaSlicer. The current macOS candidate is based on the actual Bambu Studio source foundation, retaining familiar Prepare/Preview workflows, advanced settings and actual layer-by-layer toolpath inspection. AI assistance remains central in both beginner and expert workflows, with reviewable changes, estimates and warnings.
 
-**Printer companion:** Work toward convenient phone-based monitoring and supported printer controls. Hardware integration is qualified individually; no universal compatibility is claimed.
+**Printing:** Prioritize sending reviewed jobs wirelessly from the desktop. An optional local printer bridge can also support a future iPhone companion. Physical compatibility is qualified printer by printer.
 
 The goal is an approachable 3D printing experience with serious engineering underneath it. AI assists; the user remains in control.
 
-## Latest progress · December 30, 2026
+## Latest progress · December 31, 2026
+
+- **Bambu Studio foundation:** A source-built macOS workspace is now manually usable. Model import, native viewport controls, advanced process settings, actual slicing and real layer scrubbing were independently demonstrated. A docked Studio panel preserves LayerIQ's conversational design workflow alongside the slicer, with a consistent dark interface. The earlier Orca-based prototype remains a rollback reference.
+- **Real AI and geometry:** An attended live API request generated a new, dimensionally verified CAD tray; reusable Studio conversation, preview/review, and real slicing have also been exercised offline. Broader live creative design and revision support remain in development; mock and live provider states are explicitly distinguished.
+- **Desktop handoff:** The candidate opened a reviewed, hash-verified P1S slice in installed Bambu Studio. This demonstrated file interchange, not delivery to a Bambu printer.
+- **Wireless M5 milestone:** A separate, owner-attended Ankerctl reference test on a local Linux host transferred the exact previously USB-verified 20 mm calibration cube once to a stock AnkerMake M5. The transfer and print-start request received successful responses; the owner confirmed physical preheating. Finished-part inspection and the integrated LayerIQ Print button remain pending. No firmware changes or vendor app were required for this transfer.
+
+[December 31 validation](docs/VALIDATION.md#december-31--bambu-workspace-and-stock-m5-wireless-reference-test) · [Architecture](docs/ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md)
+
+## Earlier progress · December 30, 2026
 
 **A real AI-designed part, sliced by LayerIQ and physically printed.** On December 29, the owner completed a twin-boss mounting base on an AnkerMake M5 using LayerIQ-generated G-code exported via USB. The printer reported 31 min 57 sec against a 32 min 59 sec estimate. Caliper readings were 40.05 mm, 24.03 mm and 9.99 mm compared with nominal dimensions of 40 mm, 24 mm and 10 mm respectively. The owner reported excellent surface finish and bed adhesion. This is one demonstrated physical print, not a claim of general printer compatibility or certified dimensional accuracy.
 
@@ -64,7 +73,7 @@ The December 30 experience-first D5 candidate passed 52 independently rerun focu
 
 [Physical print evidence](docs/VALIDATION.md#december-29--completed-twin-boss-mounting-base-print) · [D5/D6 attended results](docs/VALIDATION.md#december-30--owner-attended-d6-dictation) · [Updated roadmap](docs/ROADMAP.md)
 
-The subsequent Bambu-derived B1–B3 foundation gates verified mesh interchange, a source-built ARM64 slicer, and a signed offline native GUI with actual rendered M5 toolpath layers. B3 was an instrumented fixture, not a manually usable or AI-integrated release. B4 is in development; the accepted LayerIQ prototype remains preserved. The product's central vision remains a continuous agent-guided design and printing conversation, not a reskinned slicer. [Experience-first roadmap](docs/ROADMAP.md#the-interactive-3d-printing-experience--product-north-star).
+The subsequent Bambu-derived B1–B3 foundation gates verified mesh interchange, a source-built ARM64 slicer, and a signed offline native GUI with actual rendered M5 toolpath layers. B3 was an instrumented fixture, not a manually usable or AI-integrated release. B4 subsequently passed manual-workspace acceptance; the accepted earlier LayerIQ prototype remains preserved. The product's central vision remains a continuous agent-guided design and printing conversation, not a reskinned slicer. [Experience-first roadmap](docs/ROADMAP.md#the-interactive-3d-printing-experience--product-north-star).
 
 ## Earlier development milestone · December 29, 2026
 
@@ -118,16 +127,17 @@ LayerIQ is in private, personal-use prototype development. This public repositor
 
 The intended public offering is a **free, open-source 3D printing application**, subject to completion, security review and third-party licensing clearance. The application itself is intended to be free; optional external AI services may require a user-provided account or API credits. Public documentation is available now, while application source and installers are not yet released.
 
-| Capability | Public evidence through December 30, 2026 |
+| Capability | Public evidence through December 31, 2026 |
 | --- | --- |
 | Native macOS interface, interactive mesh viewport and shared project revisions | Prototype demonstrated |
-| Local OrcaSlicer execution | Actual slices verified for the owner-generated mounting plate and earlier reference parts |
+| Source-built Bambu Studio slicing and toolpath inspection | Actual native Prepare/Preview, manual import, settings and layer scrubbing demonstrated; earlier Orca results retained |
 | AI-assisted profile review, apply and rollback | Prototype demonstrated with live AI and actual slicing |
 | Local parametric CAD | Live conversational design → validated geometry → approved revision → actual slice demonstrated |
 | Model discovery and adaptation | Live model discovery demonstrated; external import remains to qualify |
 | Printer telemetry and camera | Owner-attended live M5 identity and fresh nozzle/bed readings demonstrated; camera and light qualification pending |
-| Physical print acceptance | One completed M5 USB print; three measured dimensions and actual elapsed time documented; broader qualification pending |
-| Experience-first D5–D7 | Four priorities, manual slice, local Heart/Bella playback, repaired physical dictation and centered Home accepted; full slicing and file workflow remain open |
+| Physical print acceptance | Completed M5 USB reference prints; separate real wireless cube transfer/start acknowledged and preheating observed; wireless completion pending |
+| Direct desktop wireless printing | Reference transport demonstrated on M5; LayerIQ UI integration and Bambu hardware qualification pending |
+| Experience-first D5–D7 and Bambu foundation | Guided priorities, repaired dictation, local Heart/Bella playback and manually usable advanced slicer accepted; broader conversational revisions and integrated printing remain open |
 | Adaptive calibration | Not yet qualified |
 
 <details>
@@ -177,7 +187,7 @@ flowchart TD
     C --> E[AI provider interface]
     D --> E
     C --> F[Local geometry engine]
-    D --> G[Validated profiles and OrcaSlicer]
+    D --> G[Validated profiles and Bambu Studio engine]
     G --> H[Printer adapter boundary]
     H --> I[Attended hardware qualification]
 ```
@@ -191,7 +201,8 @@ See [Architecture](docs/ARCHITECTURE.md) for component responsibilities and inte
 - **SwiftUI** — native Apple Silicon macOS interface.
 - **Node.js** — local orchestration and typed service boundary.
 - **CadQuery / OpenCASCADE** — local parametric geometry.
-- **OrcaSlicer** — established slicing engine.
+- **Bambu Studio** — source-built slicer foundation and advanced workspace. OrcaSlicer remains the historical validated prototype engine.
+- **Ankerctl** — separately qualified community transport for the stock M5 reference test; not bundled in this public repository.
 - **AI provider interface** — conversational reasoning and structured tool calls, with future local provider support.
 - **Printer adapters** — hardware-specific integrations, qualified individually.
 
@@ -205,10 +216,10 @@ One product, one shared engineering core, multiple native interfaces.
 | --- | --- |
 | macOS | Complete and qualify the native Studio and Slicer application first |
 | Windows | Native desktop variant with shared project format, engineering services and validated feature parity |
-| iPhone | Printer monitoring and qualified controls are the goal. Private file-handoff prototype demonstrated using the manufacturer's app; native Mac-to-iPhone handoff remains under development |
+| iPhone | Existing private companion; explore direct authenticated submissions through the same qualified local printer bridge, with monitoring and approved controls later |
 | iPad | Future standalone, full-featured local slicer, without requiring a desktop computer or mandatory cloud slicing; after the iPhone companion is working. Feasibility, licensing and distribution still require review |
 
-Platform expansion follows macOS acceptance and printer qualification. Windows and mobile are not publicly released applications. Bambu Studio’s familiar settings and workflow are an independent design reference for the planned expert workspace, while LayerIQ retains its native Apple visual identity, integrated AI and separate AnkerMake M5 support. The objective includes compatible factory presets and editable/importable user profiles; the current prototype is not yet at that level. Specific Bambu models, firmware and permitted integration paths remain unqualified. Future print optimization will compare known-good quality baselines with measured print times and results, without treating slicer estimates as physical validation.
+Platform expansion follows macOS acceptance and printer qualification. Windows and mobile are not publicly released applications. Bambu Studio is the source foundation for the current macOS expert workspace, while LayerIQ retains its native Apple visual identity, continuous AI assistance and separately qualified printer adapters. The objective includes compatible factory presets and editable/importable user profiles; the current prototype is not yet at that level. Specific Bambu models, firmware and permitted integration paths remain unqualified. Future print optimization will compare known-good quality baselines with measured print times and results, without treating slicer estimates as physical validation.
 
 ## Project documentation
 

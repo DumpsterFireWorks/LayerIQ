@@ -1,6 +1,6 @@
 # Architecture
 
-LayerIQ is designed as one native application with two workspaces and one shared manufacturing project.
+LayerIQ is designed as one native application with two workspaces and one shared 3D printing project.
 
 ## Component boundaries
 
@@ -12,17 +12,23 @@ LayerIQ is designed as one native application with two workspaces and one shared
 | Studio | Research and design proposals, parametric geometry and mesh inspection |
 | Geometry engine | Deterministic local construction and export; STL by default, optional STEP |
 | Slicer | Printer/filament/process profiles, reviewable changes, toolpath preparation |
-| OrcaSlicer / Bambu Studio source foundation | Existing verified prototype uses OrcaSlicer; approved migration qualifies Bambu-derived Prepare/Preview, actual slicing and toolpath rendering separately before replacing it |
+| Bambu Studio source foundation | Current candidate: actual Prepare/Preview, manual advanced settings, real toolpath rendering and local slicing; original Orca-backed prototype retained as rollback reference |
 | Printer adapter | Individually qualified telemetry and hardware capabilities |
 | AI providers | Structured reasoning and proposals; no unrestricted command execution |
 
 ## Approved workspace migration — December 30, 2026
 
-Use the actual pinned Bambu Studio source for the advanced slicer workspace instead of independently reimplementing its settings and toolpath visualization. The existing validated LayerIQ Studio, local CAD geometry engine, project/revision identity, explicit review and Apply, providers, and Heart/Bella voice remain authoritative and are preserved until integration is qualified. The B3 isolated signed fixture demonstrated source-built Prepare/Preview and actual GPU layer rendering under automated control. B4 targets manual operability; integrated conversation is a later gate. No vendor plugin is copied, no direct printer connection is implied by a profile, and no public source or installer is released by this documentation.
+Use the actual pinned Bambu Studio source for the advanced slicer workspace instead of independently reimplementing its settings and toolpath visualization. The existing validated LayerIQ Studio, local CAD geometry engine, project/revision identity, explicit review and Apply, providers, and Heart/Bella voice remain authoritative and are preserved until integration is qualified. The B3 isolated signed fixture demonstrated source-built Prepare/Preview and actual GPU layer rendering under automated control. B4 passed manual-workspace acceptance. LayerIQ's docked Studio panel subsequently exercised design review and an actual slice; a live AI request also produced a verified new local CAD model. Broader reusable live design capabilities remain in development. No vendor plugin is copied, no direct printer connection is implied by a profile, and no public source or installer is released by this documentation.
 
 The agent must stay available across Studio, Prepare and Preview, including Expert Mode. Route model selections and intent through typed, revision-bound tools; preserve the current profile and project while reviewing actual geometry/settings proposals; invalidate dependent output after accepted geometry or setting changes. Appearance previews are distinct from physical material settings. Keep actual per-file output digests, since repeated slices can differ.
 
-## Design-to-manufacture flow
+## Printer transport — December 31, 2026
+
+Profiles describe geometry and process limits; connectivity is separate. The desktop workflow must send only the current, reviewed slice through a printer-specific adapter. Bambu Studio's local P1S file handoff was demonstrated without an actual Bambu printer connection.
+
+A separately attended stock-M5 reference test used an Ankerctl-compatible local Linux bridge with a verified account-associated printer identifier and a scoped network rule. The exact USB-verified cube transferred once; the printer accepted the start request and began preheating according to the owner. Complete physical printing and integrated LayerIQ delivery remain to qualify. The reference file-transfer path does not yet establish job-specific cryptographic readback or general reliability. Keep credential custody, printer identity, explicit job approval, transaction receipts and uncertain-outcome handling separate from AI. A future authenticated local host API can be shared by the Mac, Windows and iPhone companion without exposing raw printer controls or requiring the manufacturer app for the qualified route.
+
+## Design-to-print flow
 
 1. Capture the purpose, constraints, dimensions and material requirements.
 2. Find a suitable existing design when authorized and respect its license.

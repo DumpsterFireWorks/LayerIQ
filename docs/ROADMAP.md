@@ -5,13 +5,13 @@ This is a gated research roadmap, not a release schedule. Progress is measured b
 | Stage | Acceptance target | State |
 | --- | --- | --- |
 | A — Native foundation | Native Studio/Slicer shell, persistent shared projects, actual mesh preview and responsive layouts | Prototype |
-| B — Intelligent slicing | Actual Orca slice, validated profile proposal, approval and undo; mock/live providers clearly distinguished | Prototype demonstrated |
+| B — Intelligent slicing | Actual Bambu Studio slice, familiar normal/advanced settings, validated profile proposal, approval and undo; mock/live providers clearly distinguished | Manual Bambu-based workspace and real layer inspection accepted; earlier Orca workflow retained |
 | C — Conversational Studio | Live request produces a valid local CAD result; revisions retain parameters, provenance and exportable mesh | Live design-to-slice workflow demonstrated on synthetic fixture |
 | D — Model discovery | Licensed model search, user-approved imports, source attribution and safe file validation | Live sourced search demonstrated; synthetic import tested; external-file import acceptance pending |
 | E — Read-only printer | Authenticated model/firmware/status and camera access on a qualified printer; no motion or heating | Owner-attended authenticated M5 identity and two fresh device-timestamped temperature readings matched the physical display; camera, firmware reporting and light qualification pending |
-| F — Attended manufacture | Explicitly approved print transfer and execution; physical measurements and results | One completed AnkerMake M5 twin-boss USB print documented; broader qualification pending |
+| F — Attended printing | Explicitly approved print transfer and execution; physical measurements and results | Completed M5 USB references; real Ankerctl wireless cube upload and start acknowledged with owner-observed preheating; physical completion and app integration pending |
 | G — Feedback | Compare measured outcomes and bounded calibration recommendations; preserve history | Owner reference captured; target 25–35% measured cycle-time improvement without noticeable quality loss remains unqualified |
-| H — macOS release candidate | Complete and qualify the native desktop workflow, including representative physical prints and release checks | In progress; D6 physical dictation retest passed; expert coverage gaps remain |
+| H — macOS release candidate | Complete and qualify the native desktop workflow, including representative physical prints and release checks | Bambu workspace manually accepted; continuous AI, print-host integration and broader release qualification pending |
 | I — Windows desktop | Native Windows interface with shared engineering core, matching project format, manufacturing capabilities and visual identity; qualify platform-specific dependencies and hardware access | Approved direction; after macOS acceptance |
 | J — Mobile companion | iPhone/iPad companion for supported printers: secure remote status, camera, progress, notifications, and qualified user-approved pause/cancel; project and design review | Exploratory; after desktop and printer-control qualification |
 
@@ -44,24 +44,33 @@ The slicer foundation is necessary, not the product's distinguishing feature. On
 | B1 — revision-bound mesh interchange | Verified offline with existing vendor CLI; source GUI not yet built at this gate. |
 | B2 — source-build ARM64 | Verified source compilation, two offline slices and headless layer selection; visible UI and strict bundle signing not yet proven at this gate. |
 | B3 — controlled signed visible GUI | Verified native Prepare, actual M5 bed and upstream advanced controls; real GPU toolpaths at layers 1/45/90/24 in a scripted test host. Not manual operation or AI integration. |
-| B4 — manually usable workspace | In development. Real file import, native mouse controls, full appropriate settings and toolpath scrubbing; LayerIQ visual identity. |
+| B4 — manually usable workspace | Accepted: real file import, native mouse controls, appropriate settings and actual layer scrubbing. |
+| Studio integration | Docked agent, native CAD review and slicer state exercised; one live API design verified, reusable offline flow demonstrated. Broader live use remains open. |
+| Desktop file handoff | Reviewed P1S slice opened in installed Bambu Studio; not a physical Bambu print. |
+| M5 direct wireless reference | Separate local Linux-hosted Ankerctl test: exact USB-qualified cube uploaded once, start acknowledged and owner-observed preheating. Physical completion and integrated LayerIQ print action pending. |
 | Follow-on — persistent agent and richer design | Planned: integrate the preserved Studio/CAD/voice with live review and actual slicer project state; visual selection and refinement, color/finish, reference inputs, complex creative design, hard print qualification. |
 
-No new public application release or physical print from B1–B3. No printer connectivity inferred from a selected profile; do not distribute the optional proprietary networking plugin. Review corresponding source, upstream AGPL obligations and other dependencies before distribution. Existing prototype remains the rollback. Separate the original experience acceptance from these foundation gates.
+No new public application release. B1–B3 were offline; the subsequent M5 wireless reference test used a separate community transport. No printer connectivity inferred from a selected profile; do not distribute the optional proprietary networking plugin. Review corresponding source, upstream AGPL obligations and other dependencies before distribution. Existing prototype remains the rollback. Separate the original experience acceptance from these foundation gates.
+
+## Wireless print integration — December 31, 2026
+
+The first stock-M5 wireless reference test used a community Ankerctl bridge on a local Linux host. The previously USB-qualified calibration file transferred once and the M5 accepted the start request; the owner observed preheating. This is not yet an integrated LayerIQ print, nor a completed wireless part.
+
+Next: finish the physical reference test, qualify an authenticated and narrowly scoped print-host interface, and connect the existing desktop Prepare/Preview workflow to it using the exact reviewed slice. Preserve the P1S file-handoff path, never claim a printer has received a job solely because a local bridge responded, and do not replay an uncertain submission. Later clients should share the same adapter contract rather than duplicate the printer protocol. Do not ship an unauthenticated control service or assume that every printer supports stored jobs, separate upload/start, or reliable readback.
 
 ## Platform strategy
 
 **One LayerIQ product, one shared engineering core, multiple interfaces.**
 
-- **macOS:** Finish and qualify the existing native SwiftUI Studio/Slicer application first.
-- **Windows:** Reuse the shared project format, AI provider contracts, validation, CadQuery and OrcaSlicer workflows. Evaluate a native Windows UI, with equivalent Applied Intelligence visual identity. Verify geometry and slicing parity, credential storage, process isolation, packaging and printer adapters on Windows; do not assume macOS sandboxing carries over.
-- **Mobile:** A companion experience inspired by dedicated printer apps such as AnkerMake/EufyMake, rather than a full mobile CAD or slicing engine. The desktop or an explicitly authorized local host performs engineering computation and printer communication. Target live camera, job status, temperatures, progress, completion/failure notifications and project review. Explore conversational design requests and model browsing as extensions of the shared project workflow.
+- **macOS:** Finish and qualify the source-built Bambu Studio workspace with the native LayerIQ Studio panel first. Prioritize reviewed wireless desktop printing, using actual printer-specific adapters.
+- **Windows:** Reuse the shared project format, AI provider contracts, validation, CadQuery and the Bambu Studio-based slicing workflows. Evaluate a native Windows UI, with equivalent Applied Intelligence visual identity. Verify geometry and slicing parity, credential storage, process isolation, packaging and printer adapters on Windows; do not assume macOS sandboxing carries over.
+- **Mobile:** A companion experience inspired by dedicated printer apps such as AnkerMake/EufyMake, rather than a full mobile CAD or slicing engine. The desktop or an explicitly authorized local host performs engineering computation and printer communication. The existing private iPhone companion may later submit reviewed G-code to that authenticated bridge without invoking the manufacturer's app. Target live camera, job status, temperatures, progress, completion/failure notifications and project review. Explore conversational design requests and model browsing as extensions of the shared project workflow.
 
 ### Mobile acceptance boundaries
 
 Start with read-only monitoring and a clearly labeled connection state. Remote access must be authenticated, encrypted, revocable and scoped to authorized devices; never expose raw printer endpoints directly to the public Internet. Camera access and AI image analysis require separate consent. Pause/cancel or other machine operations are enabled only after the particular printer adapter and attended safety controls have been qualified. Do not promise universal printer compatibility, unattended printing or reliable failure detection without supporting evidence.
 
-Platform expansion is sequential: complete macOS, then qualify Windows, then develop the mobile companion. These are roadmap commitments and exploration targets, not shipped capabilities or release dates.
+Platform expansion follows macOS and real printer qualification. Windows is the next desktop variant; phone and iPad capabilities are separate later work, reusing the same transport boundary. These are roadmap commitments and exploration targets, not shipped capabilities or release dates.
 
 ## Multi-provider AI and community printer support
 
@@ -77,7 +86,7 @@ These are approved roadmap directions for later milestones, not claims of shippe
 
 ### Printer profiles and community contributions
 
-- Qualify AnkerMake M5 first. After the initial macOS workflow, prioritize evaluating Bambu Lab, Prusa, and Creality/Klipper-compatible machines. These are candidate families, not confirmed hardware compatibility.
+- Build on Bambu Studio for the desktop and prioritize actual Bambu Lab printer support through appropriate supported interfaces. The stock AnkerMake M5 remains a separately qualified development and compatibility path; Prusa and Creality/Klipper are later candidates. A selected factory profile does not establish network connectivity.
 - Reuse the pinned slicer foundation's profile definitions and inheritance where licensing and compatibility allow; avoid duplicating the slicing engine. Separate slicing/profile compatibility from real printer connectivity, camera support, and machine-control qualification.
 - Develop a GitHub-based, community-maintained profile library for printer models, nozzle variants, filaments, and process settings. Document upstream origin, license, compatible firmware/nozzle/material, version history, and reproducible print-quality and timing evidence.
 - Define contributor documentation and a review/test workflow for submitted profiles. Validate schema, machine limits, inheritance and representative slicing, track provenance, and distinguish experimental community submissions from qualified profiles. Never silently replace a user's working settings.
