@@ -170,7 +170,24 @@ One explicitly approved reference print used the existing [Ankerctl community fo
 | SHA-256 | `6619dfaf1a6682f37a2b4bf20e08a0e93abb0fcb5237a27a04e6e402096b4925` |
 | Transfer | 100%, approximately four seconds; one application-level attempt |
 | Print start reply | Success from the matched peer |
-| Physical observation | Owner reported preheating |
-| Completed wireless part / dimensional inspection | Pending as of this record |
+| Physical observation | Owner confirmed completed print |
+| Completed wireless part / dimensional inspection | Owner reported 20.01–20.03 mm vs. nominal 20 mm |
 
-The community transfer acknowledges operations but does not establish cryptographic, job-specific readback. Physical completion, retry/failure handling and integrated LayerIQ send remain unqualified. This was not an upload-only or unattended test, and does not establish Bambu hardware compatibility. No firmware changes, camera access, public network service, private credentials or G-code files are included in this repository.
+The community transfer acknowledges operations but does not establish cryptographic, job-specific readback. The reference cube completed; comprehensive retry/failure handling and general-job qualification remain open. This was not an upload-only or unattended test, and does not establish Bambu hardware compatibility. No firmware changes, camera access, public network service, private credentials or G-code files are included in this repository.
+
+
+### First native wireless start — LayerIQ 0.7.7
+
+An attended test used the actual signed macOS candidate, native Bambu Preview, and the restricted authenticated local Linux-hosted M5 transport. The owner generated the tray, applied the geometry, selected four walls, sliced it, reviewed the exact current file, and clicked Send and Print once after explicit approval. The independent review verified the signed executable, the 35 activation evidence checksums and the offline refusal paths; matching local and remote receipts recorded payload acknowledgment and one successful start reply.
+
+| Recorded observation | Result |
+| --- | --- |
+| Native model | 80 × 55 × 18 mm tray; four walls |
+| Slice | 90 layers, 0.20 mm; 23.12 g; estimated 2h 14m |
+| Exact reviewed payload | 2,479,359 bytes; SHA-256 `4b83c80291bf2f32500fe05340c1fedd7c9406f879510658ccd78c637e19ad1d` |
+| Transfer and start | One application-level attempt; matched peer acknowledged data and start |
+| Physical observation | Owner confirmed the printer was working after Send and Print |
+| Completed tray / inspection | Pending at time of update |
+| Authorization cleanup | Both one-use permits removed; original firewall state verified restored |
+
+This demonstrates the integrated native print start for one bounded reference job, not a general release or universal printer support. No separate vendor app, phone, firmware modification, or paid AI call was needed for this test. The owner found switching from the approved CAD design to Prepare confusing; clearer workflow guidance remains a development item. No private credentials, host addresses, printer identifiers, or G-code files are published.
