@@ -62,7 +62,7 @@ The goal is an approachable 3D printing experience with serious engineering unde
 - **Real AI and geometry:** An attended live API request generated a new, dimensionally verified CAD tray; reusable Studio conversation, preview/review, and real slicing have also been exercised offline. Broader live creative design and revision support remain in development; mock and live provider states are explicitly distinguished.
 - **Desktop handoff:** The candidate opened a reviewed, hash-verified P1S slice in installed Bambu Studio. This demonstrated file interchange, not delivery to a Bambu printer.
 - **Wireless M5 reference:** A separate, attended local Linux-hosted Ankerctl test transferred and printed a previously USB-qualified 20 mm calibration cube on a stock AnkerMake M5. The owner confirmed completion and measured 20.01–20.03 mm.
-- **First native LayerIQ wireless print start:** Version 0.7.7 generated and sliced an 80 × 55 × 18 mm tray in the Bambu-based macOS workspace, and the owner used Send and Print. The exact reviewed 2,479,359-byte program was acknowledged by the matched M5, including one print-start reply. The owner confirmed the printer was working. Temporary permissions were removed. Physical completion and inspection are pending; only this reference job is qualified so far. No phone, vendor app, or firmware change was needed.
+- **First completed native LayerIQ wireless print:** Version 0.7.7 generated and sliced an 80 × 55 × 18 mm tray in the Bambu-based macOS workspace, and the owner used Send and Print. The exact reviewed 2,479,359-byte program was acknowledged by the matched M5, including one print-start reply. The owner confirmed the printer was working and supplied a photograph of the completed tray on January 1, 2027. Its rim, rounded corners and visible surfaces appear clean and intact in that photo; elapsed time and dimensional measurements were not reported. Temporary permissions were removed. Only this reference job is qualified so far. No phone, vendor app, or firmware change was needed.
 
 [December 31 validation](docs/VALIDATION.md#december-31--bambu-workspace-and-stock-m5-wireless-reference-test) · [Architecture](docs/ARCHITECTURE.md) · [Roadmap](docs/ROADMAP.md)
 
@@ -136,8 +136,8 @@ The intended public offering is a **free, open-source 3D printing application**,
 | Local parametric CAD | Live conversational design → validated geometry → approved revision → actual slice demonstrated |
 | Model discovery and adaptation | Live model discovery demonstrated; external import remains to qualify |
 | Printer telemetry and camera | Owner-attended live M5 identity and fresh nozzle/bed readings demonstrated; camera and light qualification pending |
-| Physical print acceptance | Completed M5 USB references and separate wireless cube; native tray start verified, finished tray pending |
-| Direct desktop wireless printing | Native 0.7.7 Send and Print demonstrated on stock M5 for one exact reviewed tray; general-job and Bambu hardware qualification pending |
+| Physical print acceptance | Completed M5 USB references and separate wireless cube; native tray completed with owner photograph |
+| Direct desktop wireless printing | Native 0.7.7 Send and Print completed on stock M5 for one exact reviewed tray; general-job and Bambu hardware qualification pending |
 | Experience-first D5–D7 and Bambu foundation | Guided priorities, repaired dictation, local Heart/Bella playback and manually usable advanced slicer accepted; broader conversational revisions and general-job printing remain open |
 | Adaptive calibration | Not yet qualified |
 

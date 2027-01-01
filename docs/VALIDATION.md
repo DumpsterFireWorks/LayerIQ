@@ -176,7 +176,7 @@ One explicitly approved reference print used the existing [Ankerctl community fo
 The community transfer acknowledges operations but does not establish cryptographic, job-specific readback. The reference cube completed; comprehensive retry/failure handling and general-job qualification remain open. This was not an upload-only or unattended test, and does not establish Bambu hardware compatibility. No firmware changes, camera access, public network service, private credentials or G-code files are included in this repository.
 
 
-### First native wireless start — LayerIQ 0.7.7
+### First completed native wireless print — LayerIQ 0.7.7 (December 31–January 1)
 
 An attended test used the actual signed macOS candidate, native Bambu Preview, and the restricted authenticated local Linux-hosted M5 transport. The owner generated the tray, applied the geometry, selected four walls, sliced it, reviewed the exact current file, and clicked Send and Print once after explicit approval. The independent review verified the signed executable, the 35 activation evidence checksums and the offline refusal paths; matching local and remote receipts recorded payload acknowledgment and one successful start reply.
 
@@ -187,7 +187,7 @@ An attended test used the actual signed macOS candidate, native Bambu Preview, a
 | Exact reviewed payload | 2,479,359 bytes; SHA-256 `4b83c80291bf2f32500fe05340c1fedd7c9406f879510658ccd78c637e19ad1d` |
 | Transfer and start | One application-level attempt; matched peer acknowledged data and start |
 | Physical observation | Owner confirmed the printer was working after Send and Print |
-| Completed tray / inspection | Pending at time of update |
+| Completed tray / inspection | January 1, 2027: owner supplied a photograph of the completed tray in response to the completion check. Visible rim, rounded corners, walls and interior appear intact; no obvious defects are visible at that angle. Actual duration, weight and dimensional measurements were not reported. |
 | Authorization cleanup | Both one-use permits removed; original firewall state verified restored |
 
-This demonstrates the integrated native print start for one bounded reference job, not a general release or universal printer support. No separate vendor app, phone, firmware modification, or paid AI call was needed for this test. The owner found switching from the approved CAD design to Prepare confusing; clearer workflow guidance remains a development item. No private credentials, host addresses, printer identifiers, or G-code files are published.
+This demonstrates the integrated native design-to-physical-print workflow for one bounded reference job. The owner's completion photograph is private evidence; it does not establish dimensional accuracy, strength, measured speed, repeatability, or general release or universal printer support. No separate vendor app, phone, firmware modification, or paid AI call was needed for this test. The owner found switching from the approved CAD design to Prepare confusing; clearer workflow guidance remains a development item. No private credentials, host addresses, printer identifiers, or G-code files are published.
